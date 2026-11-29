@@ -94,7 +94,12 @@ fn serve(config: Config, accounts: AccountStore, match_stats: MatchStats) -> any
 
     let state = Arc::new(AppState::new(config, accounts, match_stats, detect_local_address()));
     console::start(&state);
-    if state.accounts().accounts().is_empty() {
+    let has_players = state
+        .accounts()
+        .accounts()
+        .iter()
+        .any(|account| !matches!(account.account_type, AccountType::Staff | AccountType::ServerHost));
+    if !has_players {
         tracing::warn!("no accounts yet: type `add <name> <password>` to create one");
     }
     console::spawn_command_reader(state.clone());

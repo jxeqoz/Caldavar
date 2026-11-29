@@ -291,12 +291,25 @@ impl AccountStore {
             bail!("account \"{name}\" already exists");
         }
         let salt2 = random_hex(32);
+        let password_hash = srp_password_hash(&md5_hex(password), &salt2);
+        let account = self.insert_account(name, account_type, salt2, password_hash);
+        self.save()?;
+        Ok(account)
+    }
+
+    fn insert_account(
+        &mut self,
+        name: &str,
+        account_type: AccountType,
+        salt2: String,
+        password_hash: String,
+    ) -> Account {
         let account = Account {
             id: self.data.next_account_id.max(1),
             name: name.to_string(),
             account_type,
-            password_hash: srp_password_hash(&md5_hex(password), &salt2),
             salt2,
+            password_hash,
             gold_coins: 0,
             silver_coins: 0,
             selected_upgrades: Vec::new(),
@@ -313,8 +326,7 @@ impl AccountStore {
         };
         self.data.next_account_id = account.id + 1;
         self.data.accounts.push(account.clone());
-        self.save()?;
-        Ok(account)
+        account
     }
 
     pub fn set_password(&mut self, name: &str, password: &str) -> anyhow::Result<()> {

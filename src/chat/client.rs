@@ -41,6 +41,7 @@ pub fn handle(state: &AppState, connection: &mut Connection, opcode: u16, body: 
                 client.status = status::IN_GAME;
                 client.match_name = match_name;
                 client.match_id = match_id;
+                client.last_played_match_id = match_id;
             }
             if join_match_channel && match_id > 0 {
                 world.join_match_channel(account_id, match_id);
@@ -76,8 +77,10 @@ pub fn handle(state: &AppState, connection: &mut Connection, opcode: u16, body: 
         opcodes::JOIN_CHANNEL | opcodes::JOIN_CHANNEL_PASSWORD => {
             let name = PacketReader::new(body).str().unwrap_or_default();
             let mut world = state.world();
-            channels::handle(&mut world, account_id, opcode, &mut reader)?;
-            if wordle::is_channel(&name) {
+            if opcode == opcodes::JOIN_CHANNEL && name == "WORDLE" {
+                wordle::join(state, &mut world, account_id);
+            } else {
+                channels::handle(&mut world, account_id, opcode, &mut reader)?;
                 wordle::welcome(state, &world, account_id, &name);
             }
         }
@@ -196,6 +199,7 @@ fn login(state: &AppState, connection: &mut Connection, reader: &mut PacketReade
         server_address: String::new(),
         match_name: String::new(),
         match_id: 0,
+        last_played_match_id: 0,
         last_messages: Vec::new(),
     };
     profile.apply(&mut client);

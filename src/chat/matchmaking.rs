@@ -13,6 +13,9 @@ const BOT_TEAM_SIZE: u8 = 5;
 const QUEUE_ESTIMATE_SECONDS: i32 = 30;
 const FAILED_GROUP_FULL: u8 = 5;
 const FAILED_ALREADY_QUEUED: u8 = 7;
+const FAILED_BANNED: u8 = 9;
+const PENDING_MATCH_TIMEOUT: Duration = Duration::from_secs(25);
+const MISSING_PLAYER_BAN: Duration = Duration::from_secs(1);
 
 pub fn handle(state: &AppState, account_id: i32, opcode: u16, reader: &mut PacketReader) -> anyhow::Result<bool> {
     let mut world = state.world();
@@ -62,7 +65,9 @@ pub fn handle(state: &AppState, account_id: i32, opcode: u16, reader: &mut Packe
         opcodes::TMM_GROUP_PLAYER_READY_STATUS => {
             let ready = reader.u8()? != 0;
             let game_type = reader.u8()?;
-            set_ready(&mut world, account_id, ready, game_type);
+            for member in set_ready(&mut world, account_id, ready, game_type) {
+                super::wordle::join(state, &mut world, member);
+            }
         }
         // CChatManager::SendTMMGroupOptionsUpdate `0x1806E8D20`
         opcodes::TMM_GAME_OPTION_UPDATE => update_options(&mut world, account_id, reader)?,
@@ -158,6 +163,9 @@ fn create_group(world: &mut World, account_id: i32, reader: &mut PacketReader) -
     let bot_difficulty = reader.u8()?;
     let randomize_bots = reader.bool()?;
 
+    if refuse_if_banned(world, account_id) {
+        return Ok(());
+    }
     leave_group(world, account_id);
     let Some(name) = world.clients.get(&account_id).map(|client| client.name.clone()) else { return Ok(()) };
     let group_id = world.next_group_id();
@@ -221,6 +229,9 @@ fn invite(world: &World, account_id: i32, target_name: &str) {
 }
 
 fn join_group(world: &mut World, account_id: i32, inviter_name: &str) {
+    if refuse_if_banned(world, account_id) {
+        return;
+    }
     let Some(group_id) = world.client_by_name(inviter_name).and_then(|inviter| inviter.group_id) else { return };
     let Some(group) = world.groups.get(&group_id) else { return };
     let failure = if group.members.len() >= usize::from(world.team_size) {
@@ -273,6 +284,9 @@ pub fn leave_group(world: &mut World, account_id: i32) {
 
 fn remove_member(world: &mut World, account_id: i32, kicked: bool) {
     let Some(group_id) = member_group(world, account_id) else { return };
+    if let Some(matchup_id) = pending_unannounced(world, group_id) {
+        disband_pending(world, matchup_id, "A player left the group");
+    }
     let Some(group) = world.groups.get(&group_id) else {
         if let Some(client) = world.clients.get_mut(&account_id) {
             client.group_id = None;
@@ -307,9 +321,9 @@ fn remove_member(world: &mut World, account_id: i32, kicked: bool) {
     broadcast_update(world, group_id, group_update::FULL_GROUP_UPDATE, account_id);
 }
 
-fn set_ready(world: &mut World, account_id: i32, ready: bool, game_type: u8) {
-    let Some(group_id) = led_group(world, account_id) else { return };
-    let Some(group) = world.groups.get_mut(&group_id) else { return };
+fn set_ready(world: &mut World, account_id: i32, ready: bool, game_type: u8) -> Vec<i32> {
+    let Some(group_id) = led_group(world, account_id) else { return Vec::new() };
+    let Some(group) = world.groups.get_mut(&group_id) else { return Vec::new() };
     group.game_type = game_type;
     if !ready {
         if group.queued_at.is_none() {
@@ -318,14 +332,16 @@ fn set_ready(world: &mut World, account_id: i32, ready: bool, game_type: u8) {
             }
             broadcast_update(world, group_id, group_update::PARTIAL_GROUP_UPDATE, account_id);
         }
-        return;
+        return Vec::new();
     }
     let leader_was_ready = group.members.first().is_some_and(|leader| leader.ready);
     group.members.iter_mut().for_each(|member| member.ready = true);
+    let members: Vec<i32> = group.members.iter().map(|member| member.account_id).collect();
     if !leader_was_ready {
         broadcast_update(world, group_id, group_update::PARTIAL_GROUP_UPDATE, account_id);
     }
     send_to_group(world, group_id, &PacketWriter::new(opcodes::TMM_START_LOADING).finish());
+    members
 }
 
 fn set_loading(world: &mut World, account_id: i32, percent: u8) {
@@ -364,6 +380,9 @@ fn send_queue_estimate(world: &World, group_id: i32) {
 }
 
 fn leave_queue(world: &mut World, group_id: i32, account_id: i32) {
+    if let Some(matchup_id) = pending_unannounced(world, group_id) {
+        disband_pending(world, matchup_id, "A group left the queue");
+    }
     let Some(group) = world.groups.get_mut(&group_id) else { return };
     if group.queued_at.is_none() || group.matchup.is_some() {
         return;
@@ -443,6 +462,7 @@ fn queued_groups(world: &World, coop: bool) -> Vec<i32> {
 }
 
 fn run_cycle(world: &mut World) {
+    expire_pending(world);
     for group_id in queued_groups(world, true) {
         start_bot_match(world, group_id);
     }
@@ -695,13 +715,8 @@ fn spawn(
     server_chat.send(create.finish());
     info!("matchup {matchup_id} ({settings}) for players {players:?} sent to match server {server_id}");
 
-    world.pending_matches.insert(
-        matchup_id,
-        PendingMatch { server_id, players: players.clone(), groups: all_groups.clone(), match_type },
-    );
-
     // TMMMatchFound `0x1806B0590`
-    let found = PacketWriter::new(opcodes::TMM_MATCH_FOUND_UPDATE)
+    let match_found = PacketWriter::new(opcodes::TMM_MATCH_FOUND_UPDATE)
         .str(map)
         .u8(team_size)
         .u8(game_type)
@@ -709,46 +724,109 @@ fn spawn(
         .str(&location)
         .str(&format!("Match #{matchup_id}"))
         .finish();
-    for group_id in &all_groups {
-        send_to_group(world, *group_id, &PacketWriter::new(opcodes::TMM_GROUP_LEAVE_QUEUE).finish());
-        send_to_group(world, *group_id, &found);
-        send_to_group(
-            world,
-            *group_id,
-            &PacketWriter::new(opcodes::TMM_GROUP_QUEUE_UPDATE).u8(group_update::GROUP_FOUND_SERVER).finish(),
-        );
-    }
-
+    world.pending_matches.insert(
+        matchup_id,
+        PendingMatch {
+            server_id,
+            players: players.clone(),
+            groups: all_groups.clone(),
+            match_type,
+            created: Instant::now(),
+            announced: false,
+            match_found,
+        },
+    );
     for group_id in all_groups {
-        let Some(group) = world.groups.get_mut(&group_id) else { continue };
-        if group.members.len() == 1 {
-            let account_id = group.leader();
-            world.groups.remove(&group_id);
-            if let Some(client) = world.clients.get_mut(&account_id) {
-                client.group_id = None;
-            }
-            continue;
+        if let Some(group) = world.groups.get_mut(&group_id) {
+            group.matchup = Some(matchup_id);
         }
-        group.queued_at = None;
-        group.matchup = Some(matchup_id);
-        for (index, member) in group.members.iter_mut().enumerate() {
-            member.ready = index != 0;
-            member.loading_percent = 0;
-            member.in_game = true;
-        }
-        let leader = group.leader();
-        broadcast_update(world, group_id, group_update::PARTIAL_GROUP_UPDATE, leader);
     }
 }
 
+fn disband_pending(world: &mut World, matchup_id: i32, reason: &str) {
+    let Some(pending) = world.pending_matches.remove(&matchup_id) else { return };
+    info!("pending matchup {matchup_id} disbanded ({reason}); its groups go back into the queue");
+    for group_id in &pending.groups {
+        if let Some(group) = world.groups.get_mut(group_id).filter(|group| group.matchup == Some(matchup_id)) {
+            group.matchup = None;
+        }
+    }
+    if let Some(server) = world.servers.get_mut(&pending.server_id).filter(|server| server.assigned_matchup == Some(matchup_id)) {
+        server.assigned_matchup = None;
+    }
+}
+
+pub fn match_start_failed(world: &mut World, server_id: i32) {
+    let failed: Vec<i32> = world
+        .pending_matches
+        .iter()
+        .filter(|(_, pending)| pending.server_id == server_id && !pending.announced)
+        .map(|(matchup_id, _)| *matchup_id)
+        .collect();
+    for matchup_id in failed {
+        disband_pending(world, matchup_id, "Match failed to start.");
+    }
+}
+
+fn expire_pending(world: &mut World) {
+    let expired: Vec<i32> = world
+        .pending_matches
+        .iter()
+        .filter(|(_, pending)| !pending.announced && pending.created.elapsed() > PENDING_MATCH_TIMEOUT)
+        .map(|(matchup_id, _)| *matchup_id)
+        .collect();
+    for matchup_id in expired {
+        disband_pending(world, matchup_id, "Expired");
+    }
+}
+
+fn pending_unannounced(world: &World, group_id: i32) -> Option<i32> {
+    let matchup_id = world.groups.get(&group_id)?.matchup?;
+    world.pending_matches.get(&matchup_id).filter(|pending| !pending.announced).map(|_| matchup_id)
+}
+
 pub fn match_announced(world: &mut World, matchup_id: i32, match_id: i32) {
-    let Some(pending) = world.pending_matches.get(&matchup_id) else {
+    let Some(pending) = world.pending_matches.get_mut(&matchup_id) else {
         warn!("announce for unknown matchup {matchup_id}");
         return;
     };
+    let first_announce = !pending.announced;
+    pending.announced = true;
+    let groups = pending.groups.clone();
+    let match_found = pending.match_found.clone();
+    if first_announce {
+        for group_id in groups {
+            send_to_group(world, group_id, &PacketWriter::new(opcodes::TMM_GROUP_QUEUE_UPDATE).u8(group_update::GROUP_FOUND_SERVER).finish());
+            let Some(group) = world.groups.get_mut(&group_id) else { continue };
+            group.queued_at = None;
+            group.force_matchup = false;
+            send_to_group(world, group_id, &PacketWriter::new(opcodes::TMM_GROUP_LEAVE_QUEUE).finish());
+            let Some(group) = world.groups.get_mut(&group_id) else { continue };
+            if group.members.len() == 1 {
+                let account_id = group.leader();
+                world.groups.remove(&group_id);
+                if let Some(client) = world.clients.get_mut(&account_id) {
+                    client.group_id = None;
+                }
+                continue;
+            }
+            for (index, member) in group.members.iter_mut().enumerate() {
+                member.ready = index != 0;
+                member.loading_percent = 0;
+                member.in_game = true;
+            }
+            let leader = group.leader();
+            broadcast_update(world, group_id, group_update::PARTIAL_GROUP_UPDATE, leader);
+        }
+    }
+    let Some(pending) = world.pending_matches.get(&matchup_id) else { return };
     let Some(server) = world.servers.get(&pending.server_id) else { return };
     info!("match {match_id} ready on {}:{}, sending players {:?}", server.address, server.port, pending.players);
     for account_id in &pending.players {
+        if first_announce {
+            world.send_to(*account_id, match_found.clone());
+            world.send_to(*account_id, PacketWriter::new(opcodes::TMM_GROUP_QUEUE_UPDATE).u8(group_update::GROUP_FOUND_SERVER).finish());
+        }
         let Some(client) = world.clients.get(account_id) else { continue };
         let address = crate::state::address_for_peer(&server.address, &client.reached_via);
         // AutoMatchConnect `0x1806B8E20`
@@ -764,31 +842,57 @@ pub fn match_announced(world: &mut World, matchup_id: i32, match_id: i32) {
     }
 }
 
-pub fn requeue_present(world: &mut World, missing: &[i32], present: &[i32]) {
-    let names: Vec<String> = missing.iter().filter_map(|id| world.clients.get(id).map(|client| client.name.clone())).collect();
-    if !names.is_empty() {
-        let frame = PacketWriter::new(opcodes::MESSAGE_ALL)
-            .str("Matchmaking")
-            .str(&format!("The match was cancelled because {} did not connect.", names.join(", ")))
-            .finish();
-        for account_id in present {
-            world.send_to(*account_id, frame.clone());
+fn ban_seconds_left(world: &mut World, account_id: i32) -> Option<i32> {
+    let until = *world.tmm_bans.get(&account_id)?;
+    let now = Instant::now();
+    if until <= now {
+        world.tmm_bans.remove(&account_id);
+        return None;
+    }
+    Some((until - now).as_secs_f32().ceil() as i32)
+}
+
+fn refuse_if_banned(world: &mut World, account_id: i32) -> bool {
+    let Some(seconds) = ban_seconds_left(world, account_id) else { return false };
+    // TMMFailedToJoin `0x1806AF5F0`
+    world.send_to(account_id, PacketWriter::new(opcodes::TMM_FAILED_TO_JOIN).u8(FAILED_BANNED).i32(seconds).finish());
+    true
+}
+
+fn enter_queue(world: &mut World, group_id: i32) -> Vec<i32> {
+    let Some(group) = world.groups.get_mut(&group_id) else { return Vec::new() };
+    group.matchup = None;
+    group.queued_at = None;
+    for member in &mut group.members {
+        member.ready = true;
+        member.loading_percent = 0;
+        member.in_game = false;
+    }
+    let leader = group.leader();
+    let members: Vec<i32> = group.members.iter().map(|member| member.account_id).collect();
+    broadcast_update(world, group_id, group_update::PARTIAL_GROUP_UPDATE, leader);
+    send_to_group(world, group_id, &PacketWriter::new(opcodes::TMM_START_LOADING).finish());
+    members
+}
+
+pub fn report_missing(world: &mut World, missing: &[i32], present: &[i32]) -> Vec<i32> {
+    let mut group_ids: Vec<i32> = present.iter().filter_map(|account_id| member_group(world, *account_id)).collect();
+    let now = Instant::now();
+    for account_id in missing {
+        let start = world.tmm_bans.get(account_id).copied().filter(|until| *until > now).unwrap_or(now);
+        world.tmm_bans.insert(*account_id, start + MISSING_PLAYER_BAN);
+        if let Some(group_id) = member_group(world, *account_id) {
+            group_ids.retain(|id| *id != group_id);
         }
     }
-    let mut group_ids: Vec<i32> = present.iter().filter_map(|account_id| member_group(world, *account_id)).collect();
     group_ids.sort_unstable();
     group_ids.dedup();
+    let mut loading = Vec::new();
     for group_id in group_ids {
-        let Some(group) = world.groups.get_mut(&group_id) else { continue };
-        if group.queued_at.is_some() || group.members.iter().any(|member| missing.contains(&member.account_id)) {
-            continue;
-        }
-        group.queued_at = Some(Instant::now());
-        group.told_no_server = false;
         info!("matchmaking group {group_id} goes back into the queue because other players did not connect");
-        send_to_group(world, group_id, &PacketWriter::new(opcodes::TMM_GROUP_JOIN_QUEUE).finish());
-        send_queue_estimate(world, group_id);
+        loading.extend(enter_queue(world, group_id));
     }
+    loading
 }
 
 pub fn match_finished(world: &mut World, server_id: i32) {

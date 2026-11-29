@@ -5,7 +5,7 @@ use tracing::{debug, info, warn};
 use super::opcodes::{self, server_status};
 use super::packet::{PacketReader, PacketWriter};
 use super::world::GameInfo;
-use super::{Connection, matchmaking, social};
+use super::{Connection, matchmaking, social, wordle};
 use crate::crypto::name_id;
 use crate::state::AppState;
 use crate::store::AccountType;
@@ -28,7 +28,7 @@ pub fn handle_match_server(state: &AppState, connection: &mut Connection, opcode
             let _location = reader.str()?;
             let _name = reader.str()?;
             let _slave_id = reader.i32()?;
-            let _match_id = reader.i32()?;
+            let match_id = reader.i32()?;
             let status = reader.u8()?;
             let game = read_game_info(&mut reader);
             let mut world = state.world();
@@ -37,6 +37,7 @@ pub fn handle_match_server(state: &AppState, connection: &mut Connection, opcode
                     debug!("match server {server_id}: status {} -> {status}", server.status);
                 }
                 server.status = status;
+                server.last_hosted_match_id = match_id;
                 server.last_status = Some(Instant::now());
                 if let Some(game) = game {
                     server.game = game;
@@ -53,7 +54,11 @@ pub fn handle_match_server(state: &AppState, connection: &mut Connection, opcode
             let _challenge = reader.i32()?;
             let _group_count = reader.i32()?;
             let match_id = reader.i32()?;
-            matchmaking::match_announced(&mut state.world(), matchup_id, match_id);
+            let mut world = state.world();
+            if let Some(server) = world.servers.get_mut(&server_id) {
+                server.last_hosted_match_id = match_id;
+            }
+            matchmaking::match_announced(&mut world, matchup_id, match_id);
         }
         opcodes::GS_ABANDON_MATCH => {
             let failed = reader.bool().unwrap_or(false);
@@ -121,10 +126,7 @@ pub fn handle_match_server(state: &AppState, connection: &mut Connection, opcode
             let group_count = reader.i32()?.clamp(0, 64);
             let groups: Vec<i32> = (0..group_count).map_while(|_| reader.i32().ok()).collect();
             warn!("match server {server_id} was not idle for matchup {matchup_id} (groups {groups:?})");
-            free_server(state, server_id);
-            if let Some(server) = state.world().servers.get_mut(&server_id) {
-                server.status = server_status::ACTIVE;
-            }
+            matchmaking::match_start_failed(&mut state.world(), server_id);
         }
         opcodes::GS_REPORT_MISSING_PLAYERS => {
             let reason = reader.u8()?;
@@ -133,7 +135,10 @@ pub fn handle_match_server(state: &AppState, connection: &mut Connection, opcode
             let present_count = reader.u8().unwrap_or(0);
             let present: Vec<i32> = (0..present_count).map_while(|_| reader.i32().ok()).collect();
             info!("match server {server_id}: players {missing:?} never connected (reason {reason}), {present:?} did");
-            matchmaking::requeue_present(&mut state.world(), &missing, &present);
+            let mut world = state.world();
+            for account_id in matchmaking::report_missing(&mut world, &missing, &present) {
+                wordle::join(state, &mut world, account_id);
+            }
         }
         opcodes::GS_SAVE_DISCONNECT_REASON => debug!("match server {server_id}: disconnect reason counts ({} bytes)", body.len()),
         opcodes::PLAYER_SPECTATE_REQUEST => social::spectate_response(&state.world(), &mut reader)?,
@@ -287,9 +292,9 @@ pub fn handle_manager(state: &AppState, connection: &mut Connection, opcode: u16
             connection.send(
                 PacketWriter::new(opcodes::SM_OPTIONS)
                     .u8(1)
+                    .u8(1)
                     .u8(0)
-                    .u8(0)
-                    .u8(0)
+                    .u8(1)
                     .u8(1)
                     .i32(1)
                     .finish(),

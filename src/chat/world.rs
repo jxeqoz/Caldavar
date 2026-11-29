@@ -64,6 +64,7 @@ pub struct ChatClient {
     pub server_address: String,
     pub match_name: String,
     pub match_id: i32,
+    pub last_played_match_id: i32,
     pub last_messages: Vec<Instant>,
 }
 
@@ -230,6 +231,7 @@ pub struct MatchServer {
     pub last_status: Option<Instant>,
     pub chat: Option<Peer>,
     pub assigned_matchup: Option<i32>,
+    pub last_hosted_match_id: i32,
     pub game: GameInfo,
 }
 
@@ -286,6 +288,9 @@ pub struct PendingMatch {
     pub players: Vec<i32>,
     pub groups: Vec<i32>,
     pub match_type: u8,
+    pub created: Instant,
+    pub announced: bool,
+    pub match_found: Vec<u8>,
 }
 
 #[derive(Default)]
@@ -300,6 +305,7 @@ pub struct World {
     pub team_size: u8,
     pub clan_invites: HashMap<i32, ClanInvite>,
     pub clan_creations: HashMap<i32, ClanCreation>,
+    pub tmm_bans: HashMap<i32, Instant>,
     next_connection_id: u64,
     next_group_id: i32,
     next_matchup_id: i32,
@@ -388,22 +394,27 @@ impl World {
         packet.finish()
     }
 
-    // HandleNameChange `0x1806B9130`
     pub fn rename_client(&mut self, account_id: i32, name: &str, display_name: &str) {
         let Some(client) = self.clients.get_mut(&account_id) else { return };
         client.name = name.to_string();
         client.display_name = display_name.to_string();
-        let channels = client.channels.clone();
-        let frame = PacketWriter::new(opcodes::NAME_CHANGE).i32(account_id).str(display_name).finish();
-        let mut recipients = self.presence_peers(account_id);
-        recipients.push(account_id);
-        for key in channels {
-            if let Some(channel) = self.channels.get(&key) {
+        self.broadcast_name_change(account_id, &[]);
+    }
+
+    // HandleNameChange `0x1806B9130`
+    pub fn broadcast_name_change(&self, account_id: i32, former_clan_members: &[i32]) {
+        let Some(client) = self.clients.get(&account_id).filter(|client| !client.invisible()) else { return };
+        let mut recipients: Vec<i32> = client.friends.clone();
+        recipients.extend(self.clan_members_online(client.clan_id()));
+        recipients.extend_from_slice(former_clan_members);
+        for key in &client.channels {
+            if let Some(channel) = self.channels.get(key) {
                 recipients.extend(channel.members.iter().copied());
             }
         }
         recipients.sort_unstable();
         recipients.dedup();
+        let frame = PacketWriter::new(opcodes::NAME_CHANGE).i32(account_id).str(&client.display_name).finish();
         for recipient in recipients {
             self.send_to(recipient, frame.clone());
         }

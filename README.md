@@ -6,6 +6,8 @@ Caldavar brings back the online services the HoN client expects: the master serv
 
 It is meant for playing with friends on a LAN or a small VPS, for private and personal use only (see [License](#license)).
 
+Caldavar is a Rust port built on the work of **Project KONGOR**, the open-source HoN revival. If you find it useful, please star the original C# projects too: [NEXUS](https://github.com/Project-KONGOR-Open-Source/NEXUS), [COMPEL](https://github.com/Project-KONGOR-Open-Source/COMPEL) and [PK-Server](https://github.com/ProjectKONGOR/PK-Server).
+
 > Heroes of Newerth is the property of its respective owners. This project is not affiliated with or endorsed by them and does not distribute any game files.
 
 ---

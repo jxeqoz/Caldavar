@@ -237,7 +237,7 @@ pub async fn client_requester(
                 return text_status(StatusCode::BAD_REQUEST, "Missing Value For Form Parameter \"match_id\"".into());
             };
             let file_host = state.web_base_url(request.host.as_deref()).trim_start_matches("http://").to_string();
-            match stats::match_stats(&state, &account, match_id, &file_host) {
+            match stats::match_stats(&state, &account, match_id, &file_host, &cookie) {
                 Some(body) => php(body),
                 None => text_status(StatusCode::NOT_FOUND, "Match Stats Not Found".into()),
             }

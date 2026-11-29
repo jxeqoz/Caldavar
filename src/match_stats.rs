@@ -869,17 +869,30 @@ impl MatchStats {
         let stats = self.data.accounts.entry(account_id).or_default();
         for table in tables {
             let current = stats.get_mut(*table);
-            *current = TableStats {
-                rating: current.rating,
-                placement: current.placement.take(),
-                highest_medal: current.highest_medal,
-                ..TableStats::default()
-            };
+            let placement = if *table == Table::Public { None } else { current.placement.take() };
+            *current = TableStats { rating: current.rating, placement, ..TableStats::default() };
         }
         for table in ratings {
             stats.get_mut(*table).rating = DEFAULT_RATING;
         }
         self.save()
+    }
+
+    pub fn set_file_size(&mut self, match_id: i32, size: i64) -> anyhow::Result<()> {
+        let Some(record) = self.data.matches.iter_mut().find(|record| record.match_id == match_id) else { return Ok(()) };
+        record.stats.insert("file_size".to_string(), size.to_string());
+        self.save()
+    }
+
+    pub fn rename_player(&mut self, account_id: i32, nickname: &str) -> anyhow::Result<()> {
+        let mut changed = false;
+        for player in self.data.matches.iter_mut().flat_map(|record| record.players.iter_mut()) {
+            if player.account_id == account_id && player.nickname != nickname {
+                player.nickname = nickname.to_string();
+                changed = true;
+            }
+        }
+        if changed { self.save() } else { Ok(()) }
     }
 
     fn save_mastery(&self, account_id: i32) {

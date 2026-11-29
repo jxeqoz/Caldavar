@@ -3,12 +3,11 @@ use std::sync::Arc;
 
 use axum::body::Bytes;
 use axum::extract::{ConnectInfo, State};
-use axum::http::{HeaderMap, Uri};
+use axum::http::{HeaderMap, StatusCode, Uri};
 use axum::response::Response;
 use tracing::{info, warn};
 
-use super::{Request, php};
-use crate::chat::world::strip_clan_tag;
+use super::{Request, php, php_status};
 use crate::php::PhpArray;
 use crate::state::AppState;
 use crate::store::Account;
@@ -20,15 +19,15 @@ pub fn nick2id(state: &AppState, request: &Request) -> Response {
     let mut found = PhpArray::new();
     let mut any = false;
     for (_, nickname) in request.all("nickname") {
-        if let Some(account) = store.by_name(strip_clan_tag(nickname)) {
+        if let Some(account) = store.by_name(nickname) {
             found.insert(account.name.clone(), account.id);
             any = true;
         }
     }
     if !any {
-        return php(PhpArray::new().set("error", "No Account Name Matches"));
+        return php_status(StatusCode::NOT_FOUND, PhpArray::new().set("error", "No Account Name(s) Found").set_index(0, false));
     }
-    php(found.set("vested_threshold", 5).set_index(0, true))
+    php(found.set("vested_threshold", 5).set_index(0, 1))
 }
 
 fn sync_ignored(state: &AppState, account: &Account) {
@@ -95,33 +94,34 @@ pub async fn require_nickchange(
     body: Bytes,
 ) -> Response {
     let request = Request::parse(&uri, &headers, &body, remote);
-    let failure = |errors: &str| php(PhpArray::new().set("success", 0).set("errors", errors));
+    let unknown = || php(PhpArray::new().set("error", 2));
+    let failure = |errors: &str| php(PhpArray::new().set("error", 1).set("errors", errors));
     let account = state.session(&request.text("cookie")).and_then(|session| state.account_by_id(session.account_id));
-    let Some(account) = account.filter(|account| request.get("account_id").is_none_or(|id| id.trim() == account.id.to_string())) else {
-        return failure("");
+    let Some(account) = account.filter(|account| request.text("account_id").trim() == account.id.to_string()) else {
+        return unknown();
     };
-    let nickname = request.text("nickname").trim().to_string();
-    let password = request.text("password");
+    let nickname = request.text("nickname");
     if nickname.is_empty() {
         return failure("nickname:19");
     }
-    if request.text("confirmNickname").trim() != nickname {
-        return failure("confirmNickname:23");
-    }
-    if nickname.chars().count() > 15 {
+    if !(4..=12).contains(&nickname.chars().count()) {
         return failure("nickname:16");
     }
-    if nickname.chars().count() < 2 || !nickname.chars().all(|character| character.is_ascii_alphanumeric() || character == '_') {
-        return failure("nickname:17");
+    if request.text("confirmNickname") != nickname {
+        return failure("confirmNickname:23");
     }
-    if !password.trim().is_empty() && !account.check_password_md5(password.trim()) {
+    if !nickname.chars().all(|character| character.is_ascii_alphanumeric() || matches!(character, '_' | '`' | '-')) {
+        return unknown();
+    }
+    let reserved = include_str!("reserved_names.txt").lines().any(|name| name.eq_ignore_ascii_case(&nickname));
+    if reserved || state.account_by_name(&nickname).is_some() {
+        return failure("nickname:18");
+    }
+    if !account.check_password_md5(&request.text("password")) {
         return failure("password:24");
     }
     let renamed = {
         let mut store = state.accounts();
-        if store.by_name(&nickname).is_some_and(|other| other.id != account.id) {
-            return failure("nickname:18");
-        }
         store.rename(account.id, &nickname).map(|renamed| {
             let display = store.name_with_tag(&renamed);
             (renamed, display)
@@ -129,13 +129,16 @@ pub async fn require_nickchange(
     };
     match renamed {
         Ok((renamed, display)) => {
+            if let Err(error) = state.match_stats().rename_player(renamed.id, &renamed.name) {
+                warn!("could not rename {} in the match history: {error:#}", account.name);
+            }
             state.world().rename_client(renamed.id, &renamed.name, &display);
             info!("{} changed its nickname to {}", account.name, renamed.name);
-            php(PhpArray::new().set("success", 1).set("errors", "").set("nickname", renamed.name))
+            php(PhpArray::new().set("nickname", renamed.name).set("success", 1).set("error", 0))
         }
         Err(error) => {
             warn!("could not rename {}: {error:#}", account.name);
-            failure("nickname:26")
+            unknown()
         }
     }
 }

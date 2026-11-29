@@ -724,14 +724,14 @@ fn award(record: &MatchRecord, key: &str) -> String {
     recipient.to_string()
 }
 
-fn match_summary(record: &MatchRecord, file_host: &str) -> PhpArray {
+fn match_summary(record: &MatchRecord, file_host: &str, cookie: &str) -> PhpArray {
     let flag = |bit: u16| i32::from(record.server_flags & bit != 0);
     let mode = mode_code(&record.game_mode);
     let is_mode = |code: &str| i32::from(mode == code);
     let recorded = datetime(record.recorded);
     let file_size = record.int("file_size").max(0);
     let private = i32::from(!record.players.is_empty() && record.players.iter().all(|player| player.int("pub_count") == 0));
-    let url = format!("http://{file_host}/replays/{}/M{}.honreplay", record.server_id, record.match_id);
+    let url = format!("http://{file_host}/replays/{cookie}/M{}.honreplay", record.match_id);
     let mut summary = PhpArray::new()
         .set("match_id", record.match_id)
         .set("server_id", record.server_id)
@@ -982,7 +982,7 @@ fn match_mastery(requester: Option<(&PlayerRecord, &AccountStats)>, can_boost: b
         .set("mastery_super_boostnum", super_boosts)
 }
 
-pub fn match_stats(state: &AppState, account: &Account, match_id: i32, file_host: &str) -> Option<PhpArray> {
+pub fn match_stats(state: &AppState, account: &Account, match_id: i32, file_host: &str, cookie: &str) -> Option<PhpArray> {
     let (record, stats, can_boost) = {
         let store = state.match_stats();
         let record = store.match_record(match_id)?.clone();
@@ -1009,7 +1009,7 @@ pub fn match_stats(state: &AppState, account: &Account, match_id: i32, file_host
     let out = PhpArray::new()
         .set("points", account.gold_coins.to_string())
         .set("mmpoints", account.silver_coins.to_string())
-        .set("match_summ", keyed(match_summary(&record, file_host)))
+        .set("match_summ", keyed(match_summary(&record, file_host, cookie)))
         .set("match_player_stats", keyed(players))
         .set("inventory", keyed(inventories))
         .set("match_mastery", match_mastery(requester, can_boost))
@@ -1030,7 +1030,7 @@ pub fn match_stats(state: &AppState, account: &Account, match_id: i32, file_host
 
 pub fn reset_stats(state: &AppState, account: &Account, flag: impl Fn(&str) -> bool, password_md5: &str) -> serde_json::Value {
     let refuse = |reason: &str| serde_json::json!({ "success": false, "errors": reason });
-    if !password_md5.is_empty() && !account.check_password_md5(password_md5) {
+    if !account.check_password_md5(password_md5) {
         return refuse("wrong password");
     }
     let mut tables = Vec::new();
@@ -1040,10 +1040,8 @@ pub fn reset_stats(state: &AppState, account: &Account, flag: impl Fn(&str) -> b
             tables.push(table);
         }
     }
-    for (key, table) in [("psr", Table::Public), ("mmmidwars", Table::MidWars)] {
-        if flag(key) {
-            ratings.push(table);
-        }
+    if flag("psr") {
+        ratings.push(Table::Public);
     }
     if tables.is_empty() && ratings.is_empty() {
         return refuse("no options provided");

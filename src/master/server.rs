@@ -10,7 +10,7 @@ use axum::response::Response;
 use chrono::Utc;
 use tracing::{debug, info, warn};
 
-use super::{Request, empty, json, php, php_status, profile, text_status, unknown_function};
+use super::{Request, empty, php, php_status, profile, text_status, unknown_function};
 use crate::chat::opcodes::server_status;
 use crate::chat::world::{GameInfo, Manager, MatchServer};
 use crate::crypto::{name_id, new_cookie, sha1_hex};
@@ -64,10 +64,8 @@ pub async fn server_requester(
         }
         "get_quickstats" => php(PhpArray::new().set("quickstats", "OK")),
         "set_replay_size" => php(PhpArray::new().set("replay_size_update", "OK")),
-        "get_spectator_header" => json(serde_json::json!({
-            "target_url": format!("{}/replays/upload", state.web_base_url(request.host.as_deref())),
-            "s3_header": { "Content-Type": "application/zip" }
-        })),
+        "sm_upload_request" => super::replays::upload_request(&state, &request),
+        "get_spectator_header" => empty(),
         "shutdown" => {
             info!("match server session {} shutting down", request.text("session"));
             empty()
@@ -113,6 +111,7 @@ fn new_session(state: &AppState, request: &Request) -> Response {
         last_status: None,
         chat: None,
         assigned_matchup: None,
+        last_hosted_match_id: 0,
         game: Default::default(),
     };
     if let Some(previous) = state.world().servers.insert(server_id, server) {

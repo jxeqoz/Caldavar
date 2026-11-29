@@ -3,6 +3,7 @@ mod cloud;
 mod guides;
 pub mod items;
 mod profile;
+mod replays;
 mod shop;
 mod social;
 mod stats;
@@ -14,7 +15,7 @@ use std::time::Instant;
 
 use axum::Router;
 use axum::body::{Body, Bytes, to_bytes};
-use axum::extract::ConnectInfo;
+use axum::extract::{ConnectInfo, DefaultBodyLimit};
 use axum::http::{HeaderMap, StatusCode, Uri, header};
 use axum::middleware::{self, Next};
 use axum::response::{IntoResponse, Response};
@@ -33,6 +34,8 @@ pub async fn run(state: Arc<AppState>) -> anyhow::Result<()> {
         .route("/client_requester.php", any(client::client_requester))
         .route("/store_requester.php", any(client::store_requester))
         .route("/client_require_nickchange.php", any(social::require_nickchange))
+        .route("/upload_file.php", any(replays::upload).layer(DefaultBodyLimit::max(replays::MAX_UPLOAD)))
+        .route("/replays/{*rest}", any(replays::download))
         .route("/server_requester.php", any(server::server_requester))
         .route("/stats_requester.php", any(server::stats_requester))
         .route("/patcher/patcher.php", any(server::patcher))
@@ -55,6 +58,20 @@ async fn trace_http(ConnectInfo(remote): ConnectInfo<SocketAddr>, request: axum:
     let started = Instant::now();
     let method = request.method().clone();
     let uri = request.uri().clone();
+    if uri.path() == "/upload_file.php" || uri.path().starts_with("/replays/") {
+        let response = next.run(request).await;
+        console().http(
+            method.as_str(),
+            uri.path(),
+            "",
+            response.status().as_u16(),
+            started.elapsed().as_millis(),
+            0,
+            &remote.ip().to_canonical().to_string(),
+            "",
+        );
+        return response;
+    }
     let (parts, body) = request.into_parts();
     let bytes = to_bytes(body, MAX_BODY).await.unwrap_or_default();
     let function = Request::parse(&uri, &parts.headers, &bytes, remote).function();

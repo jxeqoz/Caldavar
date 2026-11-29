@@ -152,7 +152,7 @@ impl World {
             packet = packet.i32(*id).u8(*level);
         }
         if bot > 0 {
-            packet = packet.i32(wordle::BOT_ID).u8(admin_level::LEADER);
+            packet = packet.i32(wordle::BOT_ID).u8(wordle::BOT_ADMIN_LEVEL);
         }
         let members: Vec<_> = levels.iter().filter_map(|(id, level)| self.clients.get(id).map(|client| (client, *level))).collect();
         packet = packet.i32((members.len() + bot) as i32);
@@ -214,6 +214,8 @@ impl World {
             };
             let topic = if general {
                 "Welcome To Heroes Of Newerth !".to_string()
+            } else if wordle::is_channel(name) {
+                wordle::TOPIC.to_string()
             } else {
                 format!("Welcome To The {name} Channel !")
             };
@@ -230,7 +232,7 @@ impl World {
                 auth_enabled: false,
                 auth_list: Vec::new(),
             };
-            if !general && !is_clan_name {
+            if !general && !is_clan_name && !wordle::is_channel(name) {
                 channel.admins.insert(account_id, admin_level::LEADER);
             }
             self.channels.insert(key.clone(), channel);

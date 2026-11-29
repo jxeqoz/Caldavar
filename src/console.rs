@@ -618,10 +618,7 @@ fn run_command(state: &Arc<AppState>, line: &str) {
                 Err(error) => say(&format!("{RED}could not rename: {error}")),
             }
         }
-        ["wordle", word] => match crate::chat::wordle::set_word(state, word, &state.config.server_name) {
-            Ok(text) => say(&format!("{GREEN}{text}{RESET}")),
-            Err(refusal) => say(&format!("{RED}{refusal}")),
-        },
+        ["wordle", word] => say(&crate::chat::wordle::set_word(state, word, &state.config.server_name)),
         // HandleMaintenanceMessage `0x1806BDFE0`
         ["maintenance", rest @ ..] => {
             let kind = match rest.first().copied() {

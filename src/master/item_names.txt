@@ -1,0 +1,3704 @@
+15|Female Pyromancer
+16|Sexy Moon Queen
+17|Pollywog Chieftain
+18|Scorpion Magmus
+19|Female Glacius
+21|Silver Color
+22|Flag- Australia
+23|Flag- Austria
+24|Flag- Brazil
+25|Flag- Canada
+26|Hero- Night Hound
+27|Hero- Swiftblade
+28|Hero- Moon Queen
+29|Hero- Wildsoul
+30|Hero- Zephyr
+31|Hero- Magebane
+32|Hero- Scout
+33|Hero- Andromeda
+34|Hero- Valkyrie
+35|Hero- Engineer
+36|Hero- Nymphora
+37|Hero- Glacius
+38|Hero- Thunderbringer
+39|Hero- Pollywog Priest
+40|Hero- Tempest
+41|Hero- Ophelia
+42|Hero- Pyromancer
+43|Hero- Vindicator
+44|Hero- Witch Slayer
+45|Hero- The Chipper
+46|Hero- Bubbles
+47|Flag- Chile
+48|Flag- China
+49|Flag- Czech Republic
+50|Flag- Denmark
+51|Flag- United Kingdom
+52|Flag- Finland
+53|Flag- France
+54|Flag- Germany
+55|Flag- Greece
+56|Flag- Italy
+57|Flag- Japan
+58|Flag- Mexico
+59|Flag- Netherlands
+60|Flag- New Zealand
+61|Flag- Norway
+62|Flag- Paraguay
+63|Flag- Portugal
+64|Flag- Romania
+65|Flag- Russia
+66|Flag- Serbia
+67|Flag- Slovakia
+68|Flag- Slovenia
+69|Flag- South Africa
+70|Flag- South Korea
+71|Flag- Spain
+72|Flag- Sweden
+73|Flag- Switzerland
+74|Flag- Thailand
+75|Flag- Turkey
+76|Flag- United States
+77|Flag- Uruguay
+89|Flag- Argentina
+91|Taunt
+114|Hero- Armadon
+115|Hero- Behemoth
+116|Hero- Hammerstorm
+117|Hero- Pebbles
+118|Hero- Keeper of the Forest
+119|Hero- Legionnaire
+120|Hero- Predator
+121|Hero- Jeraziah
+122|Hero- Pandamonium
+123|Hero- Rampage
+124|Hero- Tundra
+125|Hero- The Gladiator
+126|Hero- Chronos
+127|Hero- Slither
+128|Hero- Blood Hunter
+129|Hero- Soulstealer
+130|Hero- The Dark Lady
+131|Hero- The Madman
+132|Hero- Arachna
+133|Hero- Corrupted Disciple
+134|Hero- Sand Wraith
+135|Hero- Forsaken Archer
+136|Hero- Fayde
+137|Hero- Defiler
+138|Hero- Demented Shaman
+139|Hero- Voodoo Jester
+140|Hero- Puppet Master
+141|Hero- Hellbringer
+142|Hero- Torturer
+143|Hero- Wretched Hag
+144|Hero- Succubus
+145|Hero- Plague Rider
+146|Hero- Soul Reaper
+147|Hero- Doctor Repulsor
+148|Hero- Devourer
+149|Hero- Electrician
+150|Hero- Kraken
+151|Hero- War Beast
+152|Hero- Pharaoh
+153|Hero- Accursed
+154|Hero- Pestilence
+155|Hero- Maliken
+156|Hero- Magmus
+157|Hero- Deadwood
+158|Hero- Balphagore
+159|Hero- Gauntlet
+160|Hero- Flint Beastwood
+164|Flamboyant Pack
+172|Frostburn Logo
+173|Golden Shield
+174|GM Badge
+175|Smackdown
+176|Raven Soulstealer
+177|Hero- Blacksmith
+178|Hero- Bombardier
+179|White Color
+180|Cannon Bombardier
+181|Nightmare Madman
+182|Clown Devourer
+183|Angelic Succubus
+184|Naughty Succubus
+185|Diamond Blue Color
+187|Pimp Slayer
+188|El Guantelete
+189|Basketball
+190|Beer
+191|Hellbourne
+192|Legion
+193|Legion vs. Hellbourne
+194|Martini
+195|Soccer
+196|Yin Yang
+197|Baseball
+198|Bolt
+199|Clover
+200|Swords
+201|Farmed
+202|Feeder
+203|Gas Mask
+204|Radiation
+205|Jolly Roger
+206|Leaf
+207|Biohazard
+208|Red Skull
+209|Ricer
+210|Headshot
+211|Skull and Crossbones
+212|Troll Face
+213|Snowboarder
+214|Ninja Bubbles
+215|Rage Face
+216|Chocolate Rain
+217|Double Rainbow
+218|Grenade
+219|I Heart Beer
+220|Hockey Mask
+221|I Heart HoN
+223|Sunset
+224|Shot Glass
+226|Rook
+227|Knight
+229|Flag- EU
+230|Hero- Moraxus
+231|Adventure Gladiator
+232|Teen Hound
+233|Hero- Myrmidon
+234|Default Account Icon
+235|Pudding Pack
+236|Captain Flint
+237|Flag- Croatia
+238|Flag- Estonia
+239|Flag- Malaysia
+240|Flag- Philippines
+241|Flag- Singapore
+242|Flag- Vietnam
+243|Pudding
+247|Flag- Bulgaria
+248|Flag- Peru
+249|Flag- Poland
+250|Flag- Taiwan
+251|Christmas Keeper
+252|Jollywood
+253|Mali Klause
+254|Banhammer
+255|Axe
+256|Lips
+257|Alien Salute
+258|Peace
+259|Groovy Peace
+260|Vacation Dampeer
+261|BRB
+262|Diva
+263|Elitist
+264|Girl Power
+265|Happy Face
+266|iRage
+267|KS King
+268|More Cowbell
+269|Portal Key
+270|Solo Mid
+271|U MAD?
+275|Flag- Bosnia
+276|Flag- Costa Rica
+277|Flag- Iceland
+278|Flag- Ireland
+279|Flag- Kurdistan
+280|Flag- Macedonia
+281|Flag- Trinidad and Tobago
+282|Flag- Ukraine
+283|Flag- England
+284|Hero- Dampeer
+285|All In
+286|Babe
+287|Car
+288|Dat Ass
+289|Eye
+290|No Sandwich
+291|Pick Tank
+292|Pro Morning
+293|Shroom
+294|Support Pro
+295|Heavy Sword
+296|Thumbs Up
+297|Too Bad
+298|Flag- Belgium
+299|Flag- Hungary
+300|Flag- Israel
+301|Flag- Lithuania
+302|Flag- Venezuela
+303|Queen Arachna
+304|Hero Alt- Cannon Bombardier
+305|Hero Alt- Captain Flint
+306|Hero Alt- Clown Devourer
+307|Hero Alt- El Guantelete
+308|Hero Alt- Female Glacius
+309|Hero Alt- Female Pyromancer
+310|Hero Alt- Naughty Succubus
+311|Hero Alt- Nightmare Madman
+312|Hero Alt- Ninja Bubbles
+313|Hero Alt- Pimp Slayer
+314|Hero Alt- Pollywog Chieftain
+315|Hero Alt- Raven Soulstealer
+316|Hero Alt- Scorpion Magmus
+317|Hero Alt- Sexy Moon Queen
+318|Hero Alt- Teen Hound
+319|Hero Alt- Vacation Dampeer
+320|Hero Alt- Queen Arachna
+324|Helga Hammerstorm
+325|AFK
+326|Coffee
+327|Come At Me Bro
+328|Health
+329|Juked
+330|Rage Quit
+331|Clubs
+332|Diamonds
+333|Hearts
+334|Spades
+335|FML
+336|Deadwood Punch
+339|Crustacean Kraken
+340|Slash Dagger
+341|Magical
+342|QQing
+343|Zombie
+344|Backdoor
+345|Bikini
+346|Bloodlust
+347|Butterfly
+348|Derp
+349|Disconnect
+350|Noob
+351|Nunchucks
+352|On a Goat
+353|Pull Them In
+354|Snowflake
+355|Spider
+356|Tower Diver
+358|Grim Reaper
+359|Sachi Swiftblade
+361|1v1 Chicken
+362|1720 IRL
+363|Bloodbath
+364|Codex 5
+365|The Grim Reaper
+366|Headphones
+367|HoN Movement
+368|Horns
+369|Jungler
+370|KDR
+371|Penguin
+372|Planet
+373|Skull
+374|Your Soul is Mine
+375|Trash
+376|Over 9000
+377|Hero- Empath
+378|Mage Empath
+379|8-Bit Devourer
+380|8-Bit Doctor Repulsor
+381|8-Bit Electrician
+382|8-Bit Pollywog Chieftain
+383|8-Bit Succubus
+385|3 Seconds
+386|Anon
+387|Cat
+388|Cookie
+389|MIA
+390|ROFL
+391|Skill Blade
+392|Hero Alt- Mage Empath
+395|Hero Alt- Grim Reaper
+396|GosuGamers
+397|HoN Super Series
+398|Carry Me
+399|Eye Heart HoN
+400|Football
+401|Heart
+402|Hockey
+403|Stars
+404|The Chops
+405|The Hawk
+406|The Soul
+407|You're Mine
+410|Badass Pack
+411|Overseer Hellbringer
+412|Mystic Tempest
+413|Honcast
+414|Gamereplays
+415|Air
+416|Earth
+417|Fire
+418|Water
+421|Hero Alt- Mystic Tempest
+422|Legendary Valkyrie
+424|8-Bit Fayde
+425|8-Bit KotF
+426|8-Bit Nightmare Madman
+427|8-Bit Night Hound
+428|8-Bit Scout
+429|8-Bit Valkyrie
+430|Anon Girl
+431|iWard
+432|Koala
+433|Reddit
+434|U Jelly?
+435|Hero- Aluna
+438|Unicorn Rampage
+439|Rainbow Rampage
+440|Heart Japan
+441|Rosie Engineer
+443|MSIvy Slither
+444|Mountain Tundra
+445|Quadropod Tremble
+447|Hero- Tremble
+449|Nomaddin
+450|Hero- Nomad
+451|Ladybug Pestilence
+453|Hero- Silhouette
+454|Wretched Hottie
+455|White Lotus Silhouette
+456|Bunny Predator
+457|Formal Friday
+458|Fun
+459|Handgun
+460|Tiger Blood
+462|Penguin Courier
+463|Whelp Courier
+464|Custom Account Icon
+465|4Xed
+466|Carry TP
+467|Not a Smurf
+468|R FTW
+469|Stupid
+470|YouNube
+472|Gore Taunt
+473|Test Custom Icon
+474|Forsaken Strider
+476|Steam Flux
+477|APM
+478|Kitty
+479|Overpowered
+480|Raven
+481|Worth It
+483|Vigilante Vindicator
+484|Hero- Flux
+485|Chicken Courier
+486|Goblin Courier
+487|Pig Courier
+488|Bat Courier
+489|Robot Courier
+491|Tech Tinker
+493|Winston Charmadon
+494|Thor Thunderbringer
+496|Golden Pebbles
+497|8-Bit Kraken
+498|8-Bit Legionnaire
+499|8-Bit Pebbles
+500|8-Bit Rainbow Rampage
+503|8-Bit El Guantelete
+504|Hero- Martyr
+505|Hero Alt- White Lotus Silhouette
+506|Mermaidon
+507|Hero Alt- Mermaidon
+509|Oni Devourer
+510|GM gold star
+519|Flag- Afghanistan
+520|King Ra
+521|Hero- Amun-Ra
+522|Baby Taunt
+524|Leprechaun Blacksmith
+525|Mutant Parasite
+526|Hero- Parasite
+528|Flag- Albania
+529|Flag- Algeria
+530|Flag- Andorra
+531|Flag- Angola
+532|Flag- Antigua
+533|Flag- Armenia
+534|Flag- Azerbaijan
+535|Flag- Bahamas
+536|Flag- Bahrain
+537|Flag- Bangladesh
+538|DDoS Suspect
+539|DDoS Boss
+540|Amphibian
+541|Babysitter
+542|Danger Monkey
+543|Demonic
+544|Lion
+545|Man Up
+546|Dryad Warden
+547|Flag- Barbados
+548|Flag- Belarus
+549|Flag- Belize
+550|Flag- Benin
+551|Flag- Bhutan
+552|Flag- Bolivia
+553|Flag- Botswana
+554|Flag- Brunei
+555|Flag- Burkina
+556|Flag- Burundi
+557|Flag- Cambodia
+558|Flag- Cameroon
+559|Flag- Cape Verde
+560|Flag- Central African Rep.
+561|Flag- Chad
+562|Flag- Colombia
+563|Phantom Defiler
+564|Royal Tanzanite Color
+566|Hero- Emerald Warden
+656|Flint Boomstick
+664|British Gentleman Pack
+668|Snow Zephyr
+669|Hillbilly Brawler
+670|Hero- Revenant
+671|Hero- Monkey King
+672|Hero- Drunken Master
+673|Alienware
+679|Heavy Metal Taunt
+701|Commander of Arms
+702|Jade Warrior
+708|Frost Rider
+709|Nyan Cat Courier
+747|Flag- Comoros
+748|Flag-  Republic of Congo
+749|Flag- Cuba
+752|Centipedalisk
+753|Sub Zero Accursed
+754|Hero- Geomancer
+781|Flag- Cyprus
+784|Mist Runner Scout
+785|Flag- Dominica
+786|Flag- DR Congo
+787|Flag- Djibouti
+788|Flag- Dominican Rep.
+789|Flag- East Timor
+790|Flag- Ecuador
+791|Flag- Egypt
+792|Flag- El Salvador
+793|Flag- Equatorial Guinea
+794|Flag- Eritrea
+795|Flag- Ethiopia
+797|Flag- Fiji
+799|Flag- Gabon
+800|Flag- Gambia
+801|Flag- Georgia
+802|Flag- Ghana
+803|Flag- Grenada
+804|Flag- Guatemala
+805|Flag- Guinea
+806|Flag- Guinea-Bissau
+807|Flag- Guyana
+808|Flag- Haiti
+809|Flag- Honduras
+810|Flag- India
+811|Flag- Indonesia
+812|Flag- Iran
+813|Flag- Iraq
+814|Flag- Ivory Coast
+815|Flag- Jamaica
+816|Flag- Jordan
+817|Flag- Kazakhstan
+818|Flag- Kenya
+819|Flag- Kiribati
+820|Flag- Kosovo
+821|Flag- Kuwait
+822|Flag- Kyrgyzstan
+823|Flag- Laos
+824|Flag- Latvia
+825|Flag- Lebanon
+826|Flag- Lesotho
+827|Flag- Liberia
+828|Flag- Liechtenstein
+829|Flag- Luxembourg
+832|Flag- Madagascar
+833|Flag- Malawi
+834|Flag- Maldives
+835|Dark Jeraziah
+838|Lord Midas
+841|Flag- Mali
+842|Logger Legionnaire
+844|Hero- Midas
+845|Hero- Master of Arms
+846|Hero- Rhapsody
+849|King Cthulhuphant
+850|Mr. Chipper
+851|Hero Alt- Mr. Chipper
+852|Hero- Cthulhuphant
+853|Hero Alt- King Cthulhuphant
+854|Magus Bane
+855|Hero Alt- Infernal Behemoth
+858|Infernal Behemoth
+861|Queen Monarch
+862|HoNWars
+863|Team TrollCasting
+864|Hero Alt- Logger Legionnaire
+865|Hero Alt- Sub Zero Accursed
+867|Hero- Monarch
+869|Gladius Beardicus
+870|I Beat Frostburn!
+873|Panthera Gemini
+874|Ronin Swiftblade
+875|Death Metal Rhapsody
+878|Cleopatra Pharaoh
+879|Mandromeda
+883|Demented Witch
+884|Hero- Gemini
+885|Flaming Deadwood
+887|Wraith Revenant
+888|Spriticus
+890|BreakyCPK Pack
+891|Turkey Zephyr
+894|Dreadknight Salforis
+895|Hero- Lord Salforis
+897|Steampunk Disciple
+898|Father Time Chronos
+900|Professor Repulsor
+901|Fallen Valkyrie
+902|Sister Martyr
+905|Corporeal Shadowblade
+906|Hero Alt- Father Time Chronos
+907|Hero- Shadowblade
+908|Hero Alt- Corporeal Shadowblade
+909|Fist of Sol Taunt
+910|Hero Alt- Fallen Valkyrie
+911|Kangamonium
+912|Hero Alt- Kangamonium
+913|Grandfather Time Chronos
+916|Mother Nature Keeper
+917|Hero Alt- Keeper of the Forest
+918|Mentor Wings
+919|Dominatrix Torturer
+921|Santa Midas
+922|Hero Alt- Midas
+923|LandShark Bloodhunter
+924|Hero Alt- Landshark
+925|Emerald Green Color
+926|Dumpster Taunt
+927|Legacy
+928|Silver Lord
+931|Hero- Artesia
+932|Arcannis
+933|Hero Alt- Arcannis
+934|Arctic Wild Soul
+935|Hero Alt- Arctic Wild Soul
+936|Patriot Bubbles
+937|Hero Alt- Patriot Bubbles
+938|Phoenix Ra
+939|Hero Alt- Phoenix Ra
+940|Dark Zealot
+941|Hero Alt- Dark Zealot
+944|Hero- Gravekeeper
+945|Shinigami Gravekeeper
+946|Jurassic Warden
+947|Hero Alt- Shinigami Gravekeeper
+948|Hero Alt- Jurassic Warden
+949|Voodoo Raptor
+950|Hero Alt- Voodoo Raptor
+951|Dino Courier
+952|Classic Pollywog Priest
+953|Hero Alt- Pollywog Priest
+954|Night Hunter
+955|Hero Alt- Night Hunter
+956|Gypsy Fayde
+957|Hero Alt- Gypsy Fayde
+958|St. Bernard Courier
+959|Panda Courier
+960|Dropping Gs Taunt
+961|Count Dampeer
+962|Hero Alt- Count Dampeer
+963|Kuznya Blacksmith
+964|Hero Alt- Kuznya Blacksmith
+965|Year of the Dragon
+966|Golden Emperor
+967|Hero Alt- Golden Emperor
+968|Shenlong
+969|Hero Alt- Shenlong
+972|Hero- Berzerker
+973|Chaos Berzerker
+974|Hero Alt- Chaos Berzerker
+975|Horseman Famine
+976|Hero Alt- Horseman Famine
+977|Horseman War
+979|Horseman Death
+980|Hero Alt- Horseman Death
+981|Horseman Pestilence
+983|Horseman Conquest
+984|Hero Alt- Horseman Conquest
+985|Golden Centurion
+986|Hero Alt- Golden Centurion
+987|Xeno Predator
+988|Hero Alt- Xeno Predator
+989|Cupid
+990|Hero Alt- Cupid
+991|Pink Diamond Color
+997|Hero- Draconis
+998|Hydraxis
+999|Hero Alt- Hydraxis
+1001|Queen Bee Monarch
+1002|Chiprel Taunt
+1003|Hero Alt- Queen Bee Monarch
+1006|Hero- Kinesis
+1007|Zeta Kinesis
+1008|Hero Alt- Zeta Kinesis
+1009|100 Heroes
+1010|Demonbuster Electrician
+1011|Hero Alt- Demonbuster Electricia
+1012|PeKing Duck
+1016|Hero- Gunblade
+1017|Warmonger Gunblade
+1018|Hero Alt- Warmonger Gunblade
+1019|Woolly Cthulhuphant
+1020|Hero Alt- Woolly Cthuluphant
+1021|Queen Of Fools
+1022|Hero Alt- Queen Of Fools
+1024|O-yoroi Gauntlet
+1025|Hero Alt- O-yoroi Gauntlet
+1028|Hero- Blitz
+1029|Celeris
+1030|Hero Alt- Celeris
+1031|Shaka Nomad
+1032|Hero Alt- Shaka Nomad
+1033|Geojuice
+1034|Hero Alt- Geojuice
+1035|Medusa Midas
+1036|Hero Alt- Medusa Midas
+1037|Chainsaw Moraxus
+1038|Hero Alt- Chainsaw Moraxus
+1039|Magmoose
+1040|Hero Alt- Magmoose
+1041|Steampunk Electrician
+1042|Hero Alt- Steampunk Electrician
+1043|Stardust Aluna
+1044|Hero Alt- Stardust Aluna
+1045|Clockwork Archer
+1046|Hero Alt- Clockwork Archer
+1047|Crematorium Balph
+1048|Hero Alt- Crematorium Balph
+1049|Rhino Rampage
+1050|Hero Alt- Rhino Rampage
+1051|Sniper Scout
+1052|Hero Alt- Sniper Scout
+1053|Plantronics GameCom
+1056|Hero- Artillery
+1057|Heavy Artillery
+1058|Hero Alt- Heavy Artillery
+1059|Pimp Pack
+1063|Hero- Ellonia
+1064|Zero
+1065|Hero Alt- Zero
+1066|Cyber Valk
+1067|Hero Alt- Cyber Valk
+1077|Team DOGKaiser
+1078|Team DivA
+1079|SBT Tester
+1080|Minotaur Behemoth
+1081|Hero Alt- Minotaur Behemoth
+1082|Kongor Taunt
+1083|Kongor Kourier
+1084|Flag- Libya
+1085|Flag- Malta
+1086|Flag- Marshall Islands
+1087|Flag- Micronesia
+1088|Flag- Mauritius
+1089|Flag- Moldova
+1090|Flag- Mongolia
+1091|Flag- Monaco
+1092|Flag- Montenegro
+1093|Flag- Morocco
+1094|Flag- Mozambique
+1095|Flag- Myanmar
+1096|Flag- Namibia
+1097|Flag- Nauru
+1098|Flag- Nepal
+1099|Flag- Niger
+1100|Flag- Nigeria
+1101|Flag- North Korea
+1102|Flag- Oman
+1103|Flag- Pakistan
+1104|Flag- Palau
+1105|Flag- Panama
+1106|Flag- Papua New Guinea
+1107|Flag- Qatar
+1108|Flag- Rwanda
+1109|Flag- Samoa
+1110|Flag- San Marino
+1111|Flag- Sao Tome Principe
+1112|Flag- Saudi Arabia
+1113|Flag- Senegal
+1114|Flag- Seychelles
+1115|Flag- Sierra Leone
+1116|Flag- Solomon Islands
+1117|Flag- Somalia
+1118|Flag- Sri Lanka
+1119|Flag- St Kitts Nevis
+1120|Flag- St Lucia
+1121|Flag- St Vincent and the Grenadi
+1122|Flag- Sudan
+1123|Flag- Suriname
+1124|Flag- Swaziland
+1125|Flag- Syria
+1126|Flag- Togo
+1127|Flag- Tonga
+1128|Flag- Tunisia
+1129|Flag- Turkmenistan
+1130|Flag- Tuvalu
+1131|Flag- Uganda
+1132|Flag- Unasur
+1133|Flag- Uzbekistan
+1134|Flag- Vanuatu
+1135|Flag- Vatican City
+1136|Flag- Yemen
+1137|Flag- Zambia
+1138|Flag- Zimbabwe
+1141|Hero- Riftwalker
+1142|Elder Riftwalker
+1143|Hero Alt- Elder Riftwalker
+1144|Jade Giant Pebbles
+1145|Hero Alt- Jade Giant Pebbles
+1146|Kinesia
+1147|Hero Alt- Kinesia
+1148|Tombstone Taunt
+1149|Aquamarine Color
+1152|Hero- Bramble
+1153|Spike
+1155|Judge Vindicator
+1156|Hero Alt- Judge Vindicator
+1157|Witch Hunter
+1158|Hero Alt- Witch Hunter
+1159|Zeppelin Bombadier
+1160|Hero Alt- Zeppelin Bombardier
+1161|Hero Showdown: Behemoth
+1162|Showdown: Pebbles
+1165|Hero- Ravenor
+1166|Dominus Ravenor
+1167|Hero Alt- Dominus Ravenor
+1168|Alien Andromeda
+1169|Hero Alt- Alien Andromeda
+1170|The Orc With No Name
+1171|Hero Alt- The Orc With No Name
+1172|Illithiphelia
+1173|Hero Alt- Illithiphelia
+1180|Sad Mascot
+1181|Happy Mascot
+1185|Chimera Draconis
+1186|Hero Alt- Chimera Draconis
+1187|Brass Arachna
+1188|Hero Alt- Brass Arachna
+1191|Honey Badger Courier
+1192|Garena Courier
+1193|Honey Badger Taunt
+1194|Uncle Sam Engineer
+1197|Antphelia
+1199|Hamster Courier
+1200|Shibo Shinobi
+1201|Hero Alt- Shibo Shinobi
+1202|Master Assassin Sil
+1203|Hero Alt- Master Assassin Sil
+1206|Hero- Prophet
+1208|Hero Alt- Bone Prophet
+1210|Hero Alt- Serpent Prophet
+1211|Phantom Tempest
+1212|Hero Alt- Phantom Tempest
+1213|Voodoo Doctor
+1214|Hero Alt- Voodoo Doctor
+1215|Infected Slither
+1216|Hero Alt- Infected Slither
+1217|ACME Taunt
+1218|Bushi Swiftblade
+1219|Hero Alt- Bushi Swiftblade
+1220|Demon Hunter Zerker
+1221|Hero Alt- Demon Hunter Zerker
+1224|Hero- Rally
+1225|Warlord Rally
+1226|Hero Alt- Warlord Rally
+1227|Joan D'Rally
+1228|Hero Alt- Joan D'Rally
+1229|Lord Thanatos
+1230|Hero Alt- Lord Thanatos
+1231|Headhunter Valkyrie
+1232|Hero Alt- Headhunter Valkyrie
+1233|Rage Bane
+1234|Hero Alt- Rage Bane
+1235|Executioner Legionnaire
+1236|Hero Alt- Executioner Legionaire
+1237|Iron Flux
+1238|Hero Alt- Iron Flux
+1239|Doll Master
+1240|Hero Alt- Doll Master
+1241|Hocus Pocus
+1242|Hero Alt- Hocus Pocus
+1243|Mecha Gemini
+1244|Hero Alt- Mecha Gemini
+1245|Submariner Kraken
+1246|Hero Alt- Submariner Kraken
+1247|Tribal Tundra
+1248|Hero Alt- Tribal Tundra
+1249|Storm Demon Ravenor
+1250|Hero Alt- Storm Demon Ravenor
+1257|Serpent Prophet
+1258|Bone Prophet
+1263|Game HoN
+1264|Gamer
+1265|Club 25
+1266|Team Player
+1267|Club 10
+1279|Blood Moon Queen
+1280|Hero Alt- Blood Moon Queen
+1281|Envy
+1282|Hero Alt- Envy
+1283|Sloth
+1284|Hero Alt- Sloth
+1285|Icy Deadwood
+1286|Scorcher
+1287|Garbagore
+1288|Hero Alt- Scorcher
+1289|Hero Alt- Garbagore
+1291|Pride
+1292|Hero Alt- Pride
+1296|Hero- Oogie
+1297|Haka
+1299|Hero Alt- Haka
+1300|Kurukuru
+1302|Hero Alt- Kurukuru
+1303|Harumon Monkey King
+1304|Hero Alt- Harumon Monkey King
+1305|Musketeer Gladiator
+1306|Hero Alt- Musketeer Gladiator
+1307|Lust
+1308|Hero Alt- Lust
+1309|Sabre Tooth Archer
+1310|Hero Alt- Sabre Tooth Archer
+1311|Seductive Pack
+1312|Wrath
+1313|Hero Alt- Wrath
+1314|Polarmonium
+1315|Hero Alt- Polarmonium
+1316|Night Hoodlum
+1317|Hero Alt- Night Hoodlum
+1318|Greed
+1319|Hero Alt- Greed
+1320|Unseelie Nymphora
+1322|Hero Showdown- Valkyrie
+1323|Hero Showdown: Devourer
+1324|HoN Community
+1326|Karabas Barabas
+1327|Hero Alt- Karabas Barabas
+1328|Gluttony
+1329|Hero Alt- Gluttony
+1330|Bone Behemoth
+1331|Hero Alt- Bone Behemoth
+1332|Futbol Bubbles
+1333|Hero Alt- Futbol Bubbles
+1334|Pirate Gunblade
+1335|Hero Alt- Pirate Gunblade
+1339|Hero- Solstice Day
+1340|Mr. Tickles
+1341|Hero Alt- Mr. Tickles Day
+1343|Duel
+1344|Hero Alt- Duel Day
+1346|Hero- Solstice Night
+1347|Hero Alt- Mr. Tickles Night
+1348|Hero Alt- Duel Night
+1349|Priestess Hellbringer
+1350|Hero Alt- Priestess Hellbringer
+1351|Frankie Pebbles
+1352|Hero Alt- Frankie Pebbles
+1353|Mummy Gauntlet
+1354|Hero Alt- Mummy Gauntlet
+1355|Hook Madman
+1356|Hero Alt- Hook Madman
+1357|Dark Succubus
+1358|Hero Alt- Dark Succubus
+1359|Fat Lady Taunt
+1360|Zenifir the Dark Elf
+1361|Hero Alt- Zenifir the Dark Elf
+1362|Baby Yaga
+1364|Dracolich Draconis
+1366|Master of Bows
+1367|Hero Alt- Master of Bows
+1368|Cenobite Torturer
+1369|Hero Alt- Cenobite Torturer
+1370|Joven Glacius
+1371|Hero Alt- Joven Glacius
+1372|Archlich Gravekeeper
+1373|Hero Alt- Archlich Gravekeeper
+1374|Reborn Disciple
+1375|Hero Alt- Reborn Disciple
+1376|Risen Ra
+1377|Hero Alt- Risen Ra
+1378|TeamPlayer
+1379|Headless Horseman Pyromancer
+1380|Hero Alt- Headless Horseman Pyro
+1381|Creature Predator
+1383|Cafe Avenger
+1384|Mid Warrior
+1387|Hero- Pearl
+1388|Brann
+1389|Hero Alt- Brann
+1391|Shadian
+1392|Hero Alt- Shadian
+1394|Caterpillar Geomancer
+1395|Hero Alt- Caterpillar Geomancer
+1396|Tesla the Mad Scientist
+1397|Hero Alt- Tesla
+1398|Mid Master
+1400|Twista
+1401|Hero Alt- Twista
+1402|Crusader Jeraziah
+1403|Hero Alt- Crusader Jeraziah
+1404|Flint Spellslinger
+1405|Hero Alt- Flint Spellslinger
+1406|Caterpillar Courier
+1407|King Animus
+1408|Hero Alt- King Animus Day
+1409|Hero Alt- King Animus Night
+1410|Holly Polly
+1411|Hero Alt- Holly Polly
+1412|Centaur Warden
+1414|Patchwork Devourer
+1415|Hero Alt- Patchwork Devourer
+1416|Gunnar the Artillerist
+1418|Blacksmith Taunt
+1419|Glorious Fayde
+1420|Hero Alt- Glorious Fayde
+1421|Queen Serecta
+1430|Hero- Grinex
+1431|Gideon
+1432|Hero Alt- Gideon
+1434|Slickz
+1435|Hero Alt- Slickz
+1437|Turkey Courier
+1438|Red Raja
+1440|Hachina
+1442|Royal Cthulhuphant
+1443|Hero Alt- Royal Cthulhuphant
+1444|Iron Tremble
+1446|Chiprel Strike Squad
+1447|Hero Alt- Chiprel Strike Squad
+1448|Anubis Pharaoh
+1449|Hero Alt- Anubis Pharaoh
+1450|Muay Tigermonium
+1451|Hero Alt- Muay Tigermonium
+1452|Young Maliken
+1453|Hero Alt- Young Maliken
+1454|Drunken Wench
+1455|Hero Alt- Drunken Wench
+1456|Primal Rampage
+1457|Hero Alt- Primal Rampage
+1460|Hero- Lodestone
+1461|Shrapnel
+1462|Hero Alt- Shrapnel
+1464|Heap
+1465|Hero Alt- Heap
+1467|Demonic Shaman
+1468|Hero Alt- Demonic Shaman
+1469|Pra Ram Archer
+1470|Hero Alt- Pra Ram Archer
+1471|Jackson Frost
+1472|Hero Alt- Jackson Frost
+1473|Rudy Rampage
+1474|Hero Alt- Rudy Rampage
+1475|Eggnog Master
+1476|Hero Alt- Eggnog Master
+1477|Frosty the Iceman
+1478|Hero Alt- Frosty
+1479|Moon Prince
+1480|Hero Alt- Moon Prince
+1481|Bravehurt Hammerstorm
+1482|Hero Alt- Bravehurt Hammerstorm
+1483|Arcsara Puppetmaster
+1484|Hero Alt- Arcsara Puppetmaster
+1485|Celebration Taunt
+1486|Flint Hellwood
+1487|Hero Alt- Flint Hellwood
+1488|Keeper of the Desert
+1489|Hero Alt- Keeper of the Desert
+1490|Glorious Dark Lady
+1491|Hero Alt- Glorious Dark Lady
+1494|DJ Rap City
+1495|Hero Alt- DJ Rap City
+1496|Topiary Warden
+1497|Hero Alt- Topiary Warden
+1498|Fortune Cookie Taunts
+1504|Charon
+1505|Dr. Beebo and Loofy
+1506|Facehugger
+1507|Hero Alt- Charon
+1508|Hero Alt- Dr. Beebo
+1510|Turtlepult
+1511|Hero Alt- Turtlepult
+1512|Tyrant
+1513|Hero Alt- Tyrant
+1514|Vagabonadon
+1515|Hero Alt- Vagabonadon
+1516|Hero Alt- Facehugger
+1519|Hero- Bushwack
+1520|Time Lord Chronos
+1521|Hero Alt- Time Lord Chronos
+1522|VRZO Thai Announcer
+1523|VRZO English Announcer
+1524|Harcoon
+1525|Hero Alt- Harcoon
+1527|Ven
+1528|Hero Alt- Ven
+1530|Stealth Hunter
+1531|Hero Alt- Stealth Hunter
+1532|Continuum Competitive
+1533|Continuum Funny
+1540|Sileena
+1541|Hero Alt- Sileena
+1542|Ruby
+1543|Hero Alt- Ruby
+1546|RXR9 the Cyber Scout
+1547|Hero Alt- Cyber Scout
+1548|Quarterback Blitz
+1549|Hero Alt- QB Blitz
+1550|Groundhog Tremble
+1551|Hero Alt- Groundhog Tremble
+1552|Shadow Wraith
+1553|Hero Alt- Shadow Wraith
+1555|Hero Alt- Mardi Gras Oogie
+1556|Den Mother
+1557|Hero Alt- Den Mother
+1559|Diseased Accursed
+1560|Hero Alt- Diseased Accursed
+1561|Savage Revenant
+1562|Hero Alt- Savage Revenant
+1563|Hope
+1564|Hero Alt- Hope
+1565|Lightningbringer
+1566|Hero Alt- Lightningbringer
+1570|Odin
+1571|Hero Alt- Odin
+1572|Zeus
+1573|Hero Alt- Zeus
+1574|Svarog
+1575|Hero Alt- Svarog
+1582|Shadowbeast
+1583|Hero Alt- Shadowbeast
+1584|Mardi Gras Oogie
+1585|Celsius
+1586|Hero Alt- Celsius
+1588|Hero- Salomon
+1589|Tengshe
+1590|Sharac
+1591|Hero Alt- Tengshe
+1592|Hero Alt- Sharac
+1596|Guan Yu
+1597|Hero Alt- Guan Yu
+1598|SlenderX
+1599|Hero Alt- SlenderX
+1600|Gutbuster
+1601|Hero Alt- Gutbuster
+1602|Quetzalcoatl
+1603|Hero Alt- Quetzalcoatl
+1604|Kali the Destroyer
+1605|Hero Alt- Kali the Destroyer
+1606|Morockus
+1608|Duchess Dampeer
+1610|Walradon
+1611|Hero Alt- Walradon
+1613|Hero- Prisoner 945
+1614|Fungal Bramble
+1615|Hero Alt- Fungal Bramble
+1616|Toadwood Deadstool
+1617|Hero Alt- Toadwood Deadstool
+1620|Throwback Valkyrie
+1621|Throwback Moon Queen
+1622|Throwback Accursed
+1623|Throwback Blood Hunter
+1624|Throwback Puppet Master
+1625|Throwback Swiftblade
+1626|Throwback Sand Wraith
+1627|Throwback Wildsoul
+1628|Throwback War Beast
+1630|Leper
+1631|Hero Alt- Leper
+1632|Quintan
+1633|Hero Alt- Quintan
+1634|Dyad
+1635|Hero Alt- Dyad
+1636|Troika
+1637|Hero Alt- Troika
+1638|Tetra
+1639|Hero Alt- Tetra
+1640|Unum
+1641|Hero Alt- Unum
+1642|Gnarwhal
+1643|Hero Alt- Gnarwhal
+1644|Jin Chan
+1645|Hero Alt- Jin Chan
+1648|Syrrus the Lightning Caller
+1649|Hero Alt- Syrrus
+1650|Arachnabot
+1651|Hero Alt- Arachnabot
+1652|Tera Monarch
+1653|Hero Alt- Tera Monarch
+1654|Hammer Lord
+1655|Hero Alt- Hammer Lord
+1656|Fat Nymphora
+1657|Hero Alt- Fat Nymphora
+1658|Rift Devourer
+1659|Hero Alt- Rift Devourer
+1660|Tommy TwoGun
+1661|Hero Alt- Tommy TwoGun
+1662|Rift Predator
+1663|Hero Alt- Rift Predator
+1664|Deconstructor
+1665|Hero Alt- Deconstructor
+1666|Penguin Priest
+1667|Hero Alt- Penguin Priest
+1668|Fu Lion Gemini
+1669|Hero Alt- Fu Lion Gemini
+1670|Baaracko
+1671|Hero Alt- Baaracko
+1672|Brutavious
+1673|Hero Alt- Brutavious
+1681|I Ain't Even a Rapper
+1682|Siege Gauntlet
+1683|Hero Alt- Siege Gauntlet
+1686|Party Zephyr
+1687|Hero Alt- Party Zephyr
+1688|Rift Arachna
+1689|Hero Alt- Rift Arachna
+1690|Tequila Master
+1691|Hero Alt- Tequila Master
+1692|Smuggler Flint
+1693|Hero Alt- Smuggler Flint
+1694|Elementbringer
+1695|Hero Alt- Elementbringer
+1697|Hero- Sir Benzington
+1698|Sir Terrowin
+1699|Hero Alt- Sir Terrowin
+1700|Sir Benzalot
+1701|Hero Alt- Sir Benzalot
+1705|Throwback Andromeda
+1706|Throwback Deadwood
+1707|Throwback Defiler
+1708|Throwback Devourer
+1709|Throwback Glacius
+1710|Throwback Keeper of the Forest
+1711|Throwback Legionnaire
+1712|Throwback Madman
+1713|Throwback Magebane
+1714|Throwback Martyr
+1715|Throwback Night Hound
+1716|Throwback Ophelia
+1717|Throwback Pebbles
+1718|Throwback Pharaoh
+1719|Throwback Scout
+1720|Throwback Slither
+1721|Throwback Soulstealer
+1722|Throwback Succubus
+1723|Throwback Tempest
+1724|Throwback Dark Lady
+1725|Throwback Torturer
+1727|Lord of Lore
+1728|1 Million Likes
+1729|Runic Shift
+1730|I Won with Frostburn
+1737|Chip Legionnaire
+1738|Hero Alt- Chip Legionnaire
+1739|Dale Berzerker
+1740|Hero Alt- Dale Berzerker
+1741|Elly Nomad
+1742|Hero Alt- Elly Nomad
+1743|Lord Garuda
+1744|Hero Alt- Lord Garuda
+1745|Impaler Valk
+1746|Hero Alt- Impaler Valk
+1747|Inti Jeraziah
+1748|Hero Alt- Inti Jeraziah
+1749|Matador Gladiator
+1750|Hero Alt- Matador Gladiator
+1755|Flag- Scotland
+1757|Hunter Rampage
+1758|Hero Alt- Hunter Rampage
+1759|Hunter Swiftblade
+1760|Hero Alt- Hunter Swiftblade
+1761|Hunter Bushwack
+1762|Hero Alt- Hunter Bushwack
+1763|Rift Bubbles
+1764|Hero Alt- Rift Bubbles
+1765|Hunter Rally
+1766|Hero Alt- Hunter Rally
+1767|Rift Slither
+1768|Hero Alt- Rift Slither
+1769|Hunter Gunblade
+1770|Hero Alt- Hunter Gunblade
+1771|Queen Riftwalker
+1772|Hero Alt- Queen Riftwalker
+1773|Rift Warden
+1774|Hero Alt- Rift Warden
+1775|Hunter Witch Slayer
+1776|Hero Alt- Hunter Witch Slayer
+1777|Sun Wukong
+1778|Hero Alt- Sun Wukong
+1779|Primal Dracon
+1780|Hero Alt- Primal Dracon
+1781|Ruin Revenant
+1782|Hero Alt- Ruin Revenant
+1783|Pandasoul
+1784|Hero Alt- Pandasoul
+1790|Hero Alt- Bunny Predator
+1791|Hero Alt- Turkey Zephyr
+1793|Laser Etched
+1794|Slasher Maliken
+1795|Hero Alt- Slasher Maliken
+1798|POG Bubbles
+1800|Stardust Green Color
+1802|Master of Design
+1803|Laser Etched
+1815|Yanluo Wang
+1816|Hero Alt- Yanluo Wang
+1825|Tangseng
+1826|Hero Alt- Tangseng
+1827|Bajie
+1828|Hero Alt- Bajie
+1829|Shaolin Magebane
+1831|Jeet Kune Dragon
+1832|Hero Alt- Jeet Kune Dragon
+1833|Steampunk Pyromancer
+1835|Drillex
+1836|Hero Alt- Drillex
+1837|Mortracksus
+1838|Hero Alt- Mortracksus
+1839|Organ Grinder Bloodhunter
+1840|Hero Alt- Organ Grinder
+1841|Steamoth
+1842|Hero Alt- Steamoth
+1843|Steampunk Aluna
+1844|Hero Alt- Steampunk Aluna
+1845|Nightmare Predator
+1846|Hero Alt- Nightmare Predator
+1847|Hang Tuah
+1848|Hero Alt- Hang Tuah
+1849|Sea King Myrmidon
+1850|Hero Alt- Sea King Myrmidon
+1856|Power Level
+1876|Captain Gorebeard
+1877|Hero Alt- Captain Gorebeard
+1878|Wicked Hag of the West
+1879|Hero Alt- Wicked Hag of the West
+1880|Guanyin
+1881|Hero Alt- Guanyin
+1882|Conquistador Aluna
+1883|Hero Alt- Conquistador Aluna
+1884|Djinn Salomon
+1885|Hero Alt- Djinn Salomon
+1886|Swarm Pestilence
+1888|Rift Ravenor
+1889|Hero Alt- Rift Ravenor
+1890|Ghatotkacha
+1891|Hero Alt- Ghatotkacha
+1892|Baron of Blackwal
+1893|Hero Alt- Baron of Blackwal
+1894|Gorilla Warfare Artillery
+1896|Flash Blitz
+1897|Hero Alt- Flash Blitz
+1907|Sylvia
+1908|Hero Alt- Sylvia
+1909|TDMonkey King
+1910|Hero Alt- TDMonkey King
+1911|Snot Keeper
+1912|Hero Alt- Snot Keeper
+1913|Earthroc Pebbles
+1914|Hero Alt- Earthroc Pebbles
+1915|Cossack
+1916|Hero Alt- Cossack
+1917|Ogre Blacksmith
+1918|Hero Alt- Ogre Blacksmith
+1919|Willow Keeper
+1920|Hero Alt- Willow Keeper
+1921|Cowardly Night Hound
+1922|Hero Alt- Cowardly Night Hound
+1923|Robotron
+1924|Hero Alt- Robotron
+1925|Scarecrow Fayde
+1926|Hero Alt- Scarecrow Fayde
+1927|Gravewood Deadyard
+1928|Hero Alt- Gravewood Deadyard
+1929|Tin Hammerstorm
+1930|Hero Alt- Tin Hammerstorm
+1931|Good Witch Pearl
+1932|Hero Alt- Good Witch Pearl
+1933|Hero Alt- Golden Pebbles
+1934|El Diablo
+1935|Hero Alt- El Diablo
+1936|Hades
+1937|Hero Alt- Hades
+1938|Set
+1939|Hero Alt- Set
+1940|Ymir
+1941|Hero Alt- Ymir
+1942|Camazotz
+1943|Hero Alt- Camazotz
+1944|Hel
+1945|Hero Alt- Hel
+1946|Cosmonaut Bubbles
+1947|Hero Alt- Cosmonaut Bubbles
+1948|Gundromeda
+1949|Hero Alt- Gundromeda
+1950|Penitent Lodestone
+1951|Hero Alt- Penitent Lodestone
+1952|Eclipse
+1953|Hero Alt- Eclipse
+1954|Mecha Draconis
+1955|Hero Alt- Mecha Draconis
+1956|Cyber Steel Grinex
+1957|Hero Alt- Cyber Steel Grinex
+1958|Brimstone
+1960|Baba Yaga
+1961|Hero Alt- Baba Yaga
+1962|Cerberus
+1963|Hero Alt- Cerberus
+1964|La Llorona
+1965|Hero Alt- La Llorona
+1966|Grendel
+1967|Hero Alt- Grendel
+1968|Chupacabra
+1969|Hero Alt- Chupacabra
+1970|Wyvern Rampage
+1971|Hero Alt- Wyvern Rampage
+1972|Bogatyr
+1974|Green Knight
+1975|Hero Alt- Green Knight
+1976|Merlin
+1977|Hero Alt- Merlin
+1978|Artesia le Fay
+1979|Hero Alt- Artesia le Fay
+1980|The Kurgan
+1981|Hero Alt- The Kurgan
+1986|Hero Alt- Dreadknight Salforis
+1992|Haiku Hero
+1994|Hero- Circe the Deceiver
+1995|Iron Maiden
+1996|Hero Alt- Iron Maiden
+1997|Poison Circe
+1998|Hero Alt- Poison Circe
+1999|Pirate Announcer
+2000|Rainbow Taunt
+2001|Treasure Chest Taunt
+2002|RoboReaper
+2003|Hero Alt- RoboReaper
+2004|Master of Cybernetics
+2005|Hero Alt- Master of Cybernetics
+2006|Sally Slither
+2007|Hero Alt- Sally Slither
+2008|Bobbi Bramble
+2009|Hero Alt- Bobbi Bramble
+2010|Amanda Panda
+2011|Hero Alt- Amanda Panda
+2012|Basher Behemoth
+2013|Hero Alt- Basher Behemoth
+2014|The Blind Prophet
+2015|Hero Alt- The Blind Prophet
+2018|Arbinger
+2019|Hero Alt- Arbinger
+2020|Orbode
+2021|Hero Alt- Orbode
+2022|Omen
+2023|Hero Alt- Omen
+2024|Edium
+2025|Hero Alt- Edium
+2026|Augur
+2027|Hero Alt- Augur
+2031|Samuel L. Jackson Pack
+2032|RoboRa
+2033|Hero Alt- RoboRa
+2034|Diligence
+2036|NanoParasite
+2037|Hero Alt- NanoParasite
+2038|Robodon
+2039|Hero Alt- Robodon
+2040|Chastity
+2041|Hero Alt- Chastity
+2042|Charity
+2043|Hero Alt- Charity
+2044|Patience
+2045|Hero Alt- Patience
+2046|Kindness
+2047|Hero Alt- Kindness
+2048|Temperance
+2049|Hero Alt- Temperance
+2050|Exterminator Nomad
+2051|Hero Alt- Exterminator Nomad
+2052|Humility
+2053|Hero Alt- Humility
+2071|Tork
+2072|Hero Alt- Tork
+2073|Baker Balphagore
+2074|Hero Alt- Baker Balphagore
+2075|Lollipop Shaman
+2076|Hero Alt- Lollipop Shaman
+2077|Ice Cream Bombardier
+2078|Hero Alt- Ice Cream Bombardier
+2079|Candy Rider
+2080|Hero Alt- Candy Rider
+2081|Santa Baby Aluna
+2082|Hero Alt- Santa Baby Aluna
+2083|Winter Solstice
+2084|Hero Alt- Winter Solstice Day
+2085|Cryo Magmus
+2086|Hero Alt- Cryo Magmus
+2087|Jupiter
+2088|Hero Alt- Jupiter
+2089|Apollo
+2090|Hero Alt- Apollo
+2091|Poseidon
+2092|Hero Alt- Poseidon
+2093|Sir Lancelot
+2094|Hero Alt- Sir Lancelot
+2095|Basilisk
+2096|Hero Alt- Basilisk
+2097|Dionysus
+2099|Hermes
+2100|Hero Alt- Hermes
+2101|Loki
+2102|Hero Alt- Loki
+2103|Anunnaki
+2104|Hero Alt- Annunaki
+2105|Eskinomad
+2106|Hero Alt- Eskinomad
+2107|RCT
+2108|Samuel L. Jackson Pack
+2110|Hero- Klanx
+2111|Sky Pirate Klanx
+2112|Hero Alt- Sky Pirate Klanx
+2113|Doomsday Klanx
+2114|Hero Alt- Doomsday Klanx
+2115|Robot Wars - Hell Forged
+2116|Robot Wars - Iron Legion
+2120|POG Accursed
+2122|POG Andromeda
+2124|POG Electrician
+2125|POG Arachna
+2126|POG Armadon
+2128|POG Behemoth
+2130|POG Balphagore
+2132|POG Blacksmith
+2134|POG Blood Hunter
+2136|POG Chipper
+2140|iNF Member
+2141|iNF Officer
+2142|iNF Supervisor
+2155|1st Day of Christmas
+2156|2nd Day of Christmas
+2157|3rd Day of Christmas
+2158|4th Day of Christmas
+2159|5th Day of Christmas
+2160|6th Day of Christmas
+2161|7th Day of Christmas
+2162|8th Day of Christmas
+2163|9th Day of Christmas
+2164|10th Day of Christmas
+2165|11th Day of Christmas
+2166|12th Day of Christmas
+2167|Frost Fields Silver
+2171|Yeniceri
+2173|Osiris
+2174|Hero Alt- Osiris
+2175|Sphinx
+2176|Hero Alt- Sphinx
+2177|Pegasus
+2178|Hero Alt- Pegasus
+2179|Hero Alt- Winter Solstice Night
+2180|Halion
+2181|Hero Alt- Halion
+2182|Asgard Thor
+2183|Hero Alt- Asgard Thor
+2184|Tyr
+2185|Hero Alt- Tyr
+2186|Hercules
+2187|Hero Alt- Hercules
+2188|Dionysus Mead Viking
+2189|Hero Alt- Dionysus Mead Viking
+2190|Syphon
+2191|Hero Alt- Syphon
+2192|Veil
+2193|Hero Alt- Veil
+2194|Rhapscallion
+2195|Hero Alt- Rhapscallion
+2196|Halcyon Judicator
+2197|Hero Alt- Halcyon Judicator
+2198|Vanish
+2199|Hero Alt- Vanish
+2200|Horus
+2201|Hero Alt- Horus
+2202|Hestia
+2203|Hero Alt- Hestia
+2206|Flag- CIS
+2208|SBT Premium
+2213|Master of Balance
+2217|Allfather Odin
+2218|Hero Alt- Allfather Odin
+2220|Hero- Moira
+2221|Singularity
+2222|Hero Alt- Hecate
+2223|Hecate
+2224|Hero Alt- Singularity
+2225|Coral Snake Medusa
+2226|Hero Alt- Coral Snake Medusa
+2227|Cursed Woodpuppet Ymir
+2228|Hero Alt- Cursed Woodpuppet Ymir
+2229|Chaos Realm Kali
+2230|Hero Alt- Chaos Realm Kali
+2231|Jade Empress
+2232|Hero Alt- Jade Empress
+2233|Drop Bearzington
+2234|Hero Alt- Drop Bearzington
+2243|Luckphora
+2244|Hero Alt- Luckphora
+2245|POG Night Hound
+2246|Rum Master
+2247|Hero Alt- Rum Master
+2250|Ragnarok Hel
+2252|Battle Armor Athena
+2253|Hero Alt- Battle Armor Athena
+2254|Boudica
+2255|Hero Alt- Boudica
+2256|Flinty Widowmaker
+2257|Hero Alt- Flinty Widowmaker
+2258|Acolyte
+2259|Hero Alt- Acolyte
+2260|POG Succubus
+2261|Scoutzo the Clown
+2262|Hero Alt- Scoutzo the Clown
+2264|Hero- Riptide
+2265|Toxin
+2266|Hero Alt- Toxin
+2267|Pisces
+2268|Hero Alt- Pisces
+2269|War Blossom
+2270|Hero Alt- War Blossom
+2271|Gargoyle
+2272|Hero Alt- Gargoyle
+2275|Blight Wraith
+2276|Hero Alt- Blight Wraith
+2277|Nuclear Winter Glacius
+2278|Hero Alt- Nuclear Winter Glacius
+2279|Safari Klanx
+2280|Hero Alt- Safari Klanx
+2281|Master of Songkran
+2282|Hero Alt- Master of Songkran
+2283|Songkran Rampage
+2284|Hero Alt- Songkran Rampage
+2285|Road Rage Rampage
+2286|Hero Alt- Road Rage Rampage
+2287|Rabid Night Bunny
+2288|Hero Alt- Rabid Night Bunny
+2289|Keeper of the Green
+2290|Hero Alt- Keeper of the Green
+2291|Axolotl Pollywog
+2292|Hero Alt- Axolotl Pollywog
+2293|Arctic Harrier
+2294|Hero Alt- Arctic Harrier
+2295|King Crab Tremble
+2296|Hero Alt- King Crab Tremble
+2297|Horny Lizardon
+2298|Hero Alt- Horny Lizardon
+2299|Gaia
+2300|Hero Alt- Gaia
+2301|Hippomonium
+2302|Hero Alt- Hippomonium
+2303|Cyber Samurai
+2304|Hero Alt- Cyber Samurai
+2305|Effigy
+2306|Hero Alt- Effigy
+2307|Corsair
+2308|Hero Alt- Corsair
+2310|Glowing Water Color
+2315|Flag- Guam
+2316|Na Khom Thai Announcer
+2320|POG Nymphora
+2321|Caller Cthulhuphant
+2322|Hero Alt- Caller Cthulhuphant
+2323|POG Fayde
+2324|Partisan Slayer
+2325|Hero Alt- Partisan Slayer
+2326|Liberator
+2327|Hero Alt- Liberator
+2328|Cherub
+2329|Hero Alt- Cherub
+2330|POG Moon Queen
+2331|Goddess Armor Athena
+2332|Hero Alt- Goddess Armor Athena
+2333|Parrot
+2334|Hero Alt- Parrot
+2335|Husher
+2336|Hero Alt- Husher
+2337|Kodia
+2338|Hero Alt- Kodia
+2339|Ninja Announcer Pack
+2340|Imperial Summoner
+2341|Hero Alt- Imperial Summoner
+2342|Royal Armor Osiris
+2344|POG Corrupted Disciple
+2349|HoNiversary Frosting Pink
+2357|Sexy Librarian
+2358|Hero Alt- Sexy Librarian
+2359|Russian Battlebear
+2360|Hero Alt- Russian Battlebear
+2361|Izbushka Courier
+2362|Battle Armor Pegasus
+2363|Hero Alt- Battle Armor Pegasus
+2364|Venus De Bubbles
+2365|Hero Alt- Venus De Bubbles
+2366|POG Flint Beastwood
+2367|Shock Troop War
+2368|Hero Alt- Shock Troop War
+2369|POG Forsaken Archer
+2370|POG Witch Slayer
+2371|Redeemed Hades
+2372|Hero Alt- Redeemed Hades
+2373|Rock God Apollo
+2375|Shark Hunter Poseidon
+2376|Hero Alt- Shark Hunter Poseidon
+2377|Savage Mace Chronos
+2378|Hero Alt- Savage Mace Chronos
+2380|Hero- Tarot
+2381|Icosa
+2382|Hero Alt- Icosa
+2383|Tyche
+2384|Hero Alt- Tyche
+2385|Roulette
+2386|Hero Alt- Roulette
+2387|Sister Death
+2388|Hero Alt- Sister Death
+2389|POG Zephyr
+2390|Balrog
+2392|Chameleon Basilisk
+2394|Wave Queen Hestia
+2395|Hero Alt- Wave Queen Hestia
+2396|Dark Angel
+2397|Hero Alt- Dark Angel
+2398|POG Devourer
+2399|Luna Moth Cherub
+2401|POG Pharaoh
+2402|Skullcrusher
+2403|Hero Alt- Skullcrusher
+2404|Taurus
+2405|Hero Alt- Taurus
+2406|Malice
+2407|Hero Alt- Malice
+2408|Manticore
+2410|Insanitarius Berzerker
+2411|Hero Alt- Insanitarius Berzerker
+2412|Gryphon Draconis
+2413|Hero Alt- Gryphon Draconis
+2414|Wicked Wish
+2416|Sinew
+2418|End Bringer Lancelot
+2420|Space Wizard Merlin
+2421|Hero Alt- Space Wizard Merlin
+2422|Olympic Pegasus
+2423|Hero Alt- Olympic Pegasus
+2424|Aquarius
+2425|Hero Alt- Aquarius
+2426|Winter Soldier Klanx
+2427|Hero Alt- Winter Soldier Klanx
+2428|Cheburashka Courier
+2429|Rulian Warlord Flint
+2430|Hero Alt- Rulian Warlord Flint
+2431|Dynasty
+2432|Hero Alt- Dynasty
+2433|Bloodtide Brigade
+2438|Axia
+2440|Uproar
+2441|Hero Alt- Uproar
+2442|Ussuri
+2443|Hero Alt- Ussuri
+2444|Riftshards Gladiator
+2446|Persian Manticore
+2447|Hero Alt- Persian Manticore
+2448|Preda Tori
+2449|Hero Alt- Preda Tori
+2450|Ellie Envy
+2452|Bonnie Blood Hunter
+2454|Lynn X
+2455|Hero Alt- Lynn X
+2456|Snowflake
+2457|Hero Alt- Snowflake
+2458|Vindi the Gray
+2459|Hero Alt- Vindi the Gray
+2460|Big Boss
+2461|Hero Alt- Big Boss
+2462|Leo
+2463|Hero Alt- Leo
+2464|Virgo
+2465|Hero Alt- Virgo
+2466|Sagittarius
+2467|Hero Alt- Sagittarius
+2468|Capricorn
+2470|Libra
+2472|Scarlord
+2474|Baal
+2475|Hero Alt- Baal
+2476|Beelzebub
+2477|Hero Alt- Beelzebub
+2480|Lady Liberty
+2481|Hero Alt- Lady Liberty
+2482|Minos
+2483|Hero Alt- Minos
+2484|Cancer
+2485|Hero Alt- Cancer
+2486|Scorpio
+2487|Hero Alt- Scorpio
+2488|Minerva
+2489|Hero Alt- Minerva
+2492|Boogie Oogie
+2493|Hero Alt- Boogie Oogie
+2494|Aeacus
+2496|Abaddon
+2498|Aries
+2499|Hero Alt- Aries
+2500|Snow Queen Shiva
+2502|Mangler
+2514|Hero Alt- La Llorona
+2517|Mistress of Arms
+2519|Gunclaw
+2521|POG Doctor Repulsor
+2522|Grizzington
+2524|Scoria
+2525|Hero Alt- Scoria
+2526|Golden Poseidon
+2530|King Minos
+2532|MechaKing
+2533|Hero Alt- MechaKing
+2539|Senior SBT
+2540|Glowing URSA Color
+2543|Pull Bomb
+2544|Essence Link
+2545|Deflection
+2546|Thunderbolt
+2547|Get Burnt
+2549|Tarot Chalice
+2550|Tarot Rune
+2551|Tarot Scale
+2557|Ogoh-ogoh
+2558|Hero Alt- Ogoh-ogoh
+2559|Hexa
+2560|Hero Alt- Hexa
+2561|Corn Stalker
+2562|Hero Alt- Corn Stalker
+2566|Rune Weaver
+2567|Hero Alt- Rune Weaver
+2568|Barrage
+2570|Arctos
+2572|URSA Courier
+2573|URSA Taunt
+2575|Hero- Kane
+2576|8-Bit Kane
+2578|Katana
+2579|Hero Alt- Katana
+2580|POG Pandamonium
+2581|POG Sand Wraith
+2582|POG Predator
+2583|POG Swiftblade
+2584|POG Wretched Hag
+2589|Septar
+2590|Hero Alt- Septar
+2591|Lady Nak
+2592|Hero Alt- Lady Nak
+2593|Lord of Locusts
+2594|Hero Alt- Lord of Locusts
+2595|Possessed Riftwalker
+2597|Thriller Rhapsody
+2598|Hero Alt- Thriller Rhapsody
+2599|Bedsheet Devourer
+2600|Hero Alt- Bedsheet Devourer
+2601|Straw Man Lodestone
+2602|Hero Alt- Straw Man Lodestone
+2603|Raving Madman
+2604|Hero Alt- Raving Madman
+2608|Glowing Halloween
+2615|Pumpkin Courier
+2621|Mae Nak
+2622|Hero Alt- Mae Nak
+2623|Invader Kane
+2624|Hero Alt- Invader Kane
+2625|Savior Legionnaire
+2626|Hero Alt- Savior Legionnaire
+2627|URSA Corps Announcer Pack
+2628|Boggus
+2630|Skiver
+2632|Brunhild
+2633|Hero Alt- Brunhild
+2634|Killawatt
+2635|Hero Alt- Killawatt
+2636|Dredger
+2638|New Year's Eve Reborn Ra
+2640|Mistletoe Succubus
+2642|Festive Pharaoh
+2644|Savior Solstice
+2645|Hero Alt- Savior Solstice
+2646|Savior Hammerstorm
+2647|Hero Alt- Savior Hammerstorm
+2648|Savior Emerald Warden
+2649|Hero Alt- Savior Emerald Warden
+2650|Invader Dampeer
+2652|Savior Pebbles
+2653|Hero Alt- Savior Pebbles
+2654|Invader Ravenor
+2655|Hero Alt- Invader Ravenor
+2665|Aluna Ward
+2666|Empath Ward
+2667|Bramble of the Bells
+2668|Hero Alt- Bramble of the Bells
+2669|Glacius Ward
+2670|Pearl Ward
+2671|Rhapsody Ward
+2672|Torturer Ward
+2673|URSA Ward
+2675|Hero- Calamity
+2676|Wynd
+2678|Cassie Calamity
+2680|Snowman Taunt
+2681|Grimm's Medic
+2683|POG Glacius
+2684|Ghosts of Christmas
+2685|Hero Alt- Ghosts of Christmas
+2686|POG Scout
+2687|Christmas Tree Ward
+2688|Menorah Ward
+2689|Calamity Ward
+2691|Cassie Ward
+2693|Present 1
+2694|Present 2
+2695|Present 3
+2696|Present 4
+2697|Present 5
+2698|Present 6
+2699|Present 7
+2700|Present 8
+2701|Present 9
+2702|Present 10
+2703|Present 11
+2704|Present 12
+2728|POG Defiler
+2729|POG Ophelia
+2730|Eagle Rider
+2731|Hero Alt- Eagle Rider
+2732|White Orc
+2733|Hero Alt- White Orc
+2734|Northman Werebear
+2736|Halfling Warrior
+2737|Hero Alt- Halfling Warrior
+2738|Treasure Hunter Hag
+2739|Hero Alt- Treasure Hunter Hag
+2740|Trophy Fayde
+2741|Hero Alt- Trophy Fayde
+2742|Necrosis
+2743|Hero Alt- Necrosis
+2744|Death Dealer
+2745|Hero Alt- Death Dealer
+2746|Pog Jeraziah
+2753|Green Wood Ram
+2754|Hero Alt- Green Wood Ram
+2755|Blackwal Salforis
+2756|Hero Alt- Blackwal Salforis
+2757|Diao Chan
+2758|Hero Alt- Diao Chan
+2759|Zhang Fei
+2761|Savior Rally
+2762|Hero Alt- Savior Rally
+2763|Lady Sita
+2765|POG Kraken
+2766|Sheep Courier
+2767|Ramayana Sita
+2769|War Effort Contender
+2770|War Effort Winner
+2771|POG Torturer
+2772|POG Voodoo
+2773|Cao Cao
+2774|Hero Alt- Cao Cao
+2775|Lu Bu
+2776|Hero Alt- Lu Bu
+2778|Hero- Deadlift
+2779|Medevac
+2780|Hero Alt- Medevac
+2781|The Grand Druid
+2782|Hero Alt- The Grand Druid
+2786|Tempest Ward
+2787|Keeper of the Forest Ward
+2788|Parasite Ward
+2789|Ophelia Ward
+2790|Solstice Ward
+2791|War Beast Ward
+2792|Cthulhuphant Ward
+2793|Deadlift Ward
+2796|Dewi Sri
+2797|Hero Alt- Dewi Sri
+2798|Shamrock Klanx
+2799|Hero Alt- Shamrock Klanx
+2800|Shamrock Ward
+2804|POG Keeper of the Forest
+2805|Trophy Legionnaire
+2806|Hero Alt- Trophy Legionnaire
+2807|Glowing Gold
+2808|Drunken Fool
+2809|Hero Alt- Drunken Fool
+2810|Fluffybringer
+2811|Hero Alt- Fluffybringer
+2812|Gisele
+2813|Hero Alt- Gisele
+2814|GSL Postman Courier
+2816|GSL Ward
+2817|Sacrilege
+2818|Hero Alt- Sacrilege
+2819|POG Legionnaire
+2820|Kissaki
+2821|Hero Alt- Kissaki
+2823|Hero- Parallax
+2824|Thai Warrior
+2826|High Priestess
+2831|LightGunblade
+2832|Hero Alt- LightGunblade
+2833|Chalawan
+2834|Hero Alt- Chalawan
+2835|Tidal Magmus
+2836|Hero Alt- Tidal Magmus
+2837|Soaker Rosie
+2838|Hero Alt- Soaker Rosie
+2839|POG Soulstealer
+2840|Trophy Swiftblade
+2841|Hero Alt- Trophy Swiftblade
+2843|DDog Ward
+2844|Sync Ward
+2849|8-Bit Ward
+2851|GSL 2015
+2852|Merrick Announcer Pack
+2853|Honiversary 5 Ward
+2854|Paku Devourer
+2855|Hero Alt- Paku Devourer
+2856|Game Master
+2857|Hero Alt- Game Master
+2858|POG Tempest
+2859|Magebane Ward
+2860|Silhouette Ward
+2861|The Dark Lady Ward
+2862|Moon Queen Ward
+2863|Swiftblade Ward
+2864|Forsaken Archer Ward
+2866|8 Bit Courier
+2876|Dominion Shadowblade
+2877|Hero Alt- Dominion Shadowblade
+2878|Pixelkeeper
+2879|Hero Alt- Pixelkeeper
+2880|DDRhapsody
+2881|Hero Alt- DDRhapsody
+2882|Savior Predator
+2883|Hero Alt- Savior Predator
+2884|POG The Dark Lady
+2885|R.I.Pepperoni Taunt
+2886|Songkran Rosie
+2888|War Effort Contender 2
+2889|War Effort Winner 2
+2893|War Effort Contender 3
+2894|Invader Pestilence
+2895|Hero Alt- Invader Pestilence
+2896|Waru
+2897|Hero Alt- Waru
+2898|Trophy Flint Beastwood
+2899|Hero Alt- Trophy Flint Beastwood
+2900|Dr. Gamer
+2901|Hero Alt- Dr. Gamer
+2902|8 Bit Rage Kid Taunt
+2903|POG Deadwood
+2904|Champion of Newerth
+2905|8-Bit Announcer Pack
+2906|The Twins
+2907|Hero Alt- The Day Twin
+2909|Dragon's Treasure Ward
+2910|Gnome Courier
+2911|Monster Trainer
+2912|Hero Alt- Monster Trainer
+2913|Atlas
+2914|Hero Alt- Atlas
+2915|POG Thunderbringer
+2916|Sir Benzington Ward
+2917|Pharaoh Ward
+2918|Pebbles Ward
+2919|Hammerstorm Ward
+2920|Fayde Ward
+2921|Magmus Ward
+2922|War Effort Contender 4
+2923|War Effort Contender 5
+2934|South East Asia Pack
+2935|Hero Alt- The Night Twin
+2936|Chang Mai
+2937|Hero Alt- Chang Mai
+2938|Bangkok Slayer
+2939|Hero Alt- Bangkok Slayer
+2940|Khon Kean Predator
+2941|Hero Alt- Khon Kean Predator
+2942|Phuket Valkyrie
+2943|Hero Alt- Phuket Valkyrie
+2944|Trophy Master of Arms
+2945|Hero Alt- Trophy Master of Arms
+2946|POG Gladiator
+2947|5's Taunt
+2948|War Effort Contender 6
+2949|War Effort Contender 7
+2950|War Effort Contender 8
+2951|War Effort Contender 9
+2952|War Effort Contender 10
+2953|War Effort Contender 11
+2954|War Effort Contender 12
+2955|War Effort Contender 13
+2959|Neolution MRR
+2963|Sterling Midas 01
+2964|Sterling Midas 02
+2965|Sterling Midas 03
+2966|Sterling Midas 04
+2967|Sterling Midas 05
+2968|Sterling Midas 06
+2969|Sterling Midas 07
+2970|Sterling Midas 08
+2971|Sterling Midas 09
+2972|Sterling Midas 10
+2974|Hero- Skrap
+2978|Bone Collector
+2979|Hero Alt- Bone Collector
+2980|Warlock
+2981|Hero Alt- Warlock
+2982|Continental Rebel
+2983|Hero Alt- Continental Rebel
+2984|Redcoat Flint
+2985|Hero Alt- Redcoat Flint
+2986|Carnystorm
+2987|Hero Alt- Carnystorm
+2988|Cirque du Silhouette
+2989|Hero Alt- Cirque du Silhouette
+2990|Freakshow
+2991|Hero Alt- Freakshow
+2992|Carnage Calamity
+2993|Hero Alt- Carnage Calamity
+2994|Sterling Midas
+2995|Hero Alt- Sterling Midas
+2996|POG Hammerstorm
+2997|Independence Day Ward
+2998|Pelita Ward
+3001|Acheron of Mana
+3002|Hero Alt- Acheron of Mana
+3003|Surfer Dude Behemoth
+3004|Hero Alt- Surfer Dude Behemoth
+3005|Luau Rhapsody
+3006|Hero Alt- Luau Rhapsody
+3007|Beach Babe Valk
+3009|Trophy Solstice
+3010|Hero Alt- Trophy Solstice Day
+3011|POG Madman
+3013|Paragon Circle Upgrade
+3014|Surfer Announcer Pack
+3015|Paragon Pet
+3016|Paragon Trail of Magic
+3017|Dazzling Paragon
+3018|Paragon Ward
+3019|Paragon Courier
+3020|Paragon Taunt
+3021|Paragon Announcer Pack
+3022|Emerald Paragon Empath
+3023|Hero Alt- Emerald Paragon Empath
+3024|Empath- Essence Link Upgrade
+3025|Empath- Illusory Veil Upgrade
+3026|Empath- Synergy Upgrade
+3027|Empath- As One Upgrade
+3028|Empath- Carnage Counter
+3033|Hero Alt- Trophy Solstice Night
+3037|Beach Volleyball Tarot
+3038|Hero Alt- Beach Volleyball Tarot
+3039|Lifeguard Kane
+3040|Hero Alt- Lifeguard Kane
+3041|Surf Wraith
+3042|Hero Alt- Surf Wraith
+3043|The Five Thunder Emperors
+3044|Hero Alt- The Five Thunder Emper
+3045|POG War Beast
+3046|Forsaken Death Prowler
+3047|Hero Alt- Forsaken Death Prowler
+3048|Deadwood Ward
+3049|Devourer Ward
+3050|Kraken Ward
+3051|Gauntlet Ward
+3052|Nomad Ward
+3053|Ravenor Ward
+3055|Beach Ball Ward
+3065|Srikandi
+3066|Hero Alt- Srikandi
+3067|Rahwana
+3068|Hero Alt- Rahwana
+3069|Dalang
+3070|Hero Alt- Dalang
+3071|Floral Ellonia
+3072|Hero Alt- Floral Ellonia
+3073|Arachnae
+3075|Trophy Valkyrie
+3076|Hero Alt- Trophy Valkyrie
+3077|POG Engineer
+3078|Amethyst Paragon Parasite
+3079|Hero Alt- Amethyst Paragon Paras
+3080|Parasite- Carnage Counter
+3081|Parasite- Leech Upgrade
+3082|Parasite- Infest Upgrade
+3083|Parasite- Draining Venom Upgrade
+3084|Parasite- Facehug Upgrade
+3085|SEA Mothers Day Icon
+3086|Erik the Red
+3087|Hero Alt- Erik the Red
+3089|Rocky
+3090|Hero Alt- Rocky
+3091|Mr. Marvelous
+3092|Hero Alt- Mr. Marvelous
+3093|Blaze
+3094|Hero Alt- Blaze
+3095|The Vanishing Woman
+3096|Hero Alt- The Vanishing Woman
+3097|Hang Jebat
+3098|Hero Alt- Hang Jebat
+3099|POG Soulreaper
+3100|Wolf Time! Taunt
+3101|Red Mist
+3102|Hero Alt- Red Mist Fayde
+3105|MadCat Madman
+3106|Hero Alt- MadCat Madman
+3107|Construction Worker Behemoth
+3108|Hero Alt- Construction Worker Be
+3109|Karnak the Tomb Guardian
+3110|Hero Alt- Karnak the Tomb Guardi
+3111|Bloodthirsty Dampeer
+3112|Hero Alt- Bloodthirsty Dampeer
+3113|Trophy Pyromancer
+3114|Hero Alt- Trophy Pyromancer
+3115|POG Pollywog Priest
+3116|Opal Paragon Riftwalker
+3118|Riftwalker- Cascade Event Upgrad
+3119|Riftwalker- Shared Existence Upg
+3120|Riftwalker- Rift Burn Upgrade
+3121|Riftwalker- Wormhole Upgrade
+3122|Riftwalker- Carnage Counter
+3125|Mountain Dew Monkey King
+3127|Tourmaline Paragon Rhapsody
+3128|Hero Alt- Tourmaline Paragon Rha
+3129|Rhapsody- Carnage Counter
+3130|Rhapsody- Staccato Upgrade
+3131|Rhapsody- Disco Inferno Upgrade
+3132|Rhapsody- Arcane Hymn Upgrade
+3133|Rhapsody- Protective Melody Upgr
+3135|Headmistress
+3136|Hero Alt- Headmistress
+3137|Necronomicon Vindicator
+3138|Hero Alt- Necronomicon Vindicato
+3139|Rune Breaker
+3140|Hero Alt- Rune Breaker
+3141|Vanquish
+3142|Hero Alt- Vanquish
+3143|Carrion Beetle
+3144|Hero Alt- Carrion Beetle
+3145|POG Maliken
+3147|Bubbles Ward
+3148|Chronos Ward
+3149|Wildsoul Ward
+3150|Plague Rider Ward
+3151|Rally Ward
+3152|Wretched Hag Ward
+3153|Dark Master Announcer Pack
+3155|Hero- Nitro
+3156|Danse Macabre
+3157|Hero Alt- Danse Macabre
+3158|Marauder
+3159|Hero Alt- Marauder
+3181|Svana
+3183|Cesspool
+3184|Hero Alt- Cesspool
+3185|Amadea
+3186|Hero Alt- Amadea
+3187|Fright Hound
+3188|Hero Alt- Fright Hound
+3189|Arimane the Pit Lord
+3190|Hero Alt- Arimane the Pit Lord
+3191|Trophy Amun Ra
+3192|Hero Alt- Trophy Amun Ra
+3193|POG Plague Rider
+3194|Hired Gun Flint
+3195|Hero Alt- Hired Gun Flint
+3204|Paku Devourer Ward
+3205|Captain Gorebeard Ward
+3206|Bedsheet Devourer Ward
+3207|Jin Chan Ward
+3208|Angry Merrick
+3209|BreakyCPK Icon
+3210|For The Legion
+3211|iCounterward
+3212|My Main Is 1800
+3213|One More Drop
+3214|Rhapionnaire
+3215|The End In Sight
+3216|Wolf Deal With It
+3217|Rift Devourer Ward
+3218|Gluttony Devourer Ward
+3219|Halloween Ward
+3220|Keelhaul Devourer
+3221|Hero Alt- Keelhaul Devourer
+3222|Adkarna Assassin
+3223|Hero Alt- Adkarna Assassin
+3224|Rhadamanthus
+3225|Hero Alt- Rhadamanthus
+3226|Blightstalker Rally
+3227|Hero Alt- Blightstalker Rally
+3228|Mercenary Legionnaire
+3229|Hero Alt- Mercenary Legionnai
+3230|POG Puppet Master
+3231|Zircon Paragon Glacius
+3232|Hero Alt- Zircon Paragon Glacius
+3233|Glacius- Tundra Blast Upgrade
+3234|Glacius- Ice Imprisonment Upgrad
+3235|Glacius- Chilling Presence Upgra
+3236|Glacius- Glacial Downpour Upgrad
+3237|Glacius- Carnage Counter
+3239|Trick or Treat Tarot
+3240|Hero Alt- Trick or Treat Tarot
+3241|Trophy Magmus
+3242|Hero Alt- Trophy Magmus
+3243|Trophy Parasite
+3244|Hero Alt- Trophy Parasite
+3245|Hotshot Heroes Ward
+3247|Jackpot Name Color
+3248|Azurite
+3249|Hero Alt- Azurite
+3250|Revenant- Defile Upgrade
+3251|Revenant- Mortification Upgrade
+3252|Revenant- Essence Shroud Upgrade
+3253|Revenant- Manifestation Upgrade
+3254|Revenant- Carnage Counter
+3256|Polyphemus
+3257|Hero Alt- Polyphemus
+3258|Mermaid Torturer
+3260|Persephone
+3261|Hero Alt- Persephone
+3262|Keeper of the Harvest
+3263|Hero Alt- Keeper of the Harvest
+3264|Slap the Troll Taunt
+3265|POG Wildsoul
+3266|Siam Warrior Bombardier
+3267|Hero Alt- Siam Warrior Bombardie
+3268|Siam Warrior Rampage
+3269|Hero Alt- Siam Warrior Rampage
+3270|Siam Warrior Swiftblade
+3271|Hero Alt- Siam Warrior Swiftblad
+3272|Siam Warrior Ward
+3273|Yi Peng
+3274|Hero Alt- Yi Peng
+3275|Adkarna King
+3276|Hero Alt- Adkarna King
+3277|Holidaykeeper Hestia
+3278|Hero Alt- Holidaykeeper Hestia
+3279|Siam Warrior Forsaken Archer
+3280|Hero Alt- Siam Warrior Forsaken
+3281|Siam Warrior Legionnaire
+3282|Hero Alt- Siam Warrior Legionnai
+3283|Siam Warrior Voodoo Jester
+3284|Hero Alt- Siam Warrior Voodoo Je
+3285|Blade of Sol
+3286|Hero Alt- Blade of Sol
+3287|POG Demented Shaman
+3288|Fairy Courier
+3289|Thanksgiving Ward
+3290|Siam Taunt
+3294|Hero Alt- Mercenary Legionnaire
+3295|POG Gauntlet
+3296|Candy Kane
+3298|Christmas Lights Andromeda
+3300|Yuletide
+3301|Hero Alt- Yuletide
+3302|Christmas Carol
+3303|Hero Alt- Christmas Carol
+3304|Bask in My Presents Ra
+3305|Hero Alt- Bask in My Presents Ra
+3306|Lapis Lazuli Paragon Witch Slaye
+3307|Hero Alt- Lapis Lazuli Paragon W
+3308|Witch Slayer- Graveyard Upgrade
+3309|Witch Slayer- Miniaturization Up
+3310|Witch Slayer- Power Drain Upgrad
+3311|Witch Slayer- Silver Bullet Upgr
+3312|Witch Slayer- Carnage Counter
+3313|Christmas 2015 Ward
+3314|New Year 2016 Ward
+3318|Siam Warrior Announcer Pack
+3319|Bosozoku Nitro
+3320|Hero Alt- Bosozoku Nitro
+3321|Siam Warrior Bushwack
+3322|Hero Alt- Siam Warrior Bushwack
+3323|Siam Warrior Kane
+3324|Hero Alt- Siam Warrior Kane
+3325|Siam Warrior Skrap
+3326|Hero Alt- Siam Warrior Skrap
+3338|Hero- King Klout
+3339|King Truffle
+3340|Hero Alt- King Truffle
+3341|King Klaus
+3342|Hero Alt- King Klaus
+3346|Lion of Sol
+3347|Hero Alt- Lion of Sol
+3348|Mechartesia
+3349|Hero Alt- Mechartesia
+3350|Gladiclaus
+3351|Hero Alt- Gladiclaus
+3352|Boulderdash
+3353|Hero Alt- Boulderdash
+3354|Adkarna Valkyrie
+3355|Hero Alt- Adkarna Valkyrie
+3356|Snowglobe
+3357|Hero Alt- Snowglobe
+3358|Blitzen
+3359|Hero Alt- Blitzen
+3360|Lord Pestilence
+3361|Hero Alt- Lord Pestilence
+3362|Tigersoul
+3363|Hero Alt- Tigersoul
+3364|Bloodaxe Berzerker
+3366|Pan
+3367|Hero Alt- Pan
+3368|Trophy Witch Slayer
+3369|Hero Alt- Trophy Witch Slayer
+3372|Alexandrite Paragon Wretched Hag
+3373|Hero Alt- Paragon Wretched Hag
+3374|Wretched Hag- Haunt Upgrade
+3375|Wretched Hag- Flash of Darkness
+3376|Wretched Hag- Sonar Scream Upgra
+3377|Wretched Hag- Bat Blast Upgrade
+3378|Wretched Hag- Carnage Counter
+3380|POG Slither
+3381|POG Hellbringer
+3382|Flag- Palestine
+3383|2015 Present 1
+3384|2015 Present 2
+3385|2015 Present 3
+3386|2015 Present 4
+3387|2015 Present 5
+3388|2015 Present 6
+3389|2015 Present 7
+3390|2015 Present 8
+3391|2015 Present 9
+3392|2015 Present 10
+3393|2015 Present 11
+3394|2015 Present 12
+3396|Gingerbread Man
+3409|Invader Gauntlet
+3410|Hero Alt- Invader Gauntlet
+3411|Siege Golem Pebbles
+3413|Uschi
+3414|Hero Alt- Uschi
+3415|Steam Knight Pharaoh
+3416|Hero Alt- Steam Knight Pharaoh
+3417|Ravus
+3418|Hero Alt- Ravus
+3419|Black Widow
+3421|Steam Mage Bubbles
+3423|Carnelian Paragon Behemoth
+3424|Hero Alt- Carnelian Paragon Behe
+3425|Behemoth- Fissure Upgrade
+3426|Behemoth- Enrage Upgrade
+3427|Behemoth- Heavyweight Upgrade
+3428|Behemoth- Shockwave Upgrade
+3429|Behemoth- Carnage Counter
+3436|POG Magmus
+3437|Knightslayer
+3438|Hero Alt- Knightslayer
+3439|Inquisitor
+3440|Hero Alt- Inquisitor
+3441|Unbound Monkey King
+3442|Hero Alt- Unbound Monkey King
+3443|Nian Guardian Kinesis
+3445|Nian Guardian Pandamonium
+3446|Hero Alt- Nian Pandamonium
+3447|Topaz Paragon Puppet Master
+3448|Hero Alt- Topaz Puppet Master
+3449|Puppet Master- Puppeteer's Hold
+3450|Puppet Master- Puppet Show Upgra
+3451|Puppet Master- Whiplash Upgrade
+3452|Puppet Master- Voodoo Puppet Upg
+3453|Bloodstone Paragon Torturer
+3454|Hero Alt- Bloodstone Torturer
+3455|Torturer- Chain Reaction Upgrade
+3456|Torturer- Impalement Upgrade
+3457|Torturer- Agonizing Bonds Upgrad
+3458|Torturer- Torment Upgrade
+3459|Trophy Nomad
+3460|Hero Alt- Trophy Nomad
+3463|Puppet Master- Carnage Counter
+3464|Torturer- Carnage Counter
+3466|Chinese New Year 2016 Ward
+3467|Zhaojun
+3468|Hero Alt- Zhaojun
+3469|Nian Guardian Moon Queen
+3470|Hero Alt- Nian Moon Queen
+3471|Get REKT Taunt
+3473|War Effort Contender 14
+3486|POG Valkyrie
+3487|Shadowkiller
+3488|Hero Alt- Shadowkiller
+3489|Overly Attached Empath
+3490|Hero Alt- Overly Attached Empath
+3491|Eos
+3493|High School Sweetheart
+3494|Hero Alt- High School Sweetheart
+3495|Valentine's Day Ward 2016
+3496|Garnet Paragon Dr. Repulsor
+3497|Hero Alt- Paragon Dr. Repulsor
+3498|Doctor Repulsor- Magnetic Contra
+3499|Doctor Repulsor- Opposite Charge
+3500|Doctor Repulsor- Electric Frenzy
+3501|Doctor Repulsor- Ludicrous Speed
+3502|Doctor Repulsor- Carnage Counter
+3510|Dragon Courier Stage 1
+3511|Dragon Courier Stage 2
+3512|Dragon Courier Stage 3
+3513|Dragon Courier Stage 4
+3514|Dragon Courier Stage 5
+3516|An Artists Touch
+3517|Baker Balphagore
+3518|Benefactors
+3519|Blitz IRL
+3520|Booboo and Friends
+3521|Carnage in Caldavar I
+3522|Carnage in Caldavar II
+3523|Carnage in Caldavar III
+3524|Circe IRL
+3525|Come Follow Me Instagram
+3526|Come Follow Me Twitter
+3527|Epic Rap Battle of History
+3528|Gold Offering I
+3529|Gold Offering II
+3530|Marathoner
+3531|Marathoner II
+3532|Hardcore Marathoners
+3533|Have You Met My Friend
+3534|HoN Body Art
+3535|Knightslayers I
+3536|Knightslayers II
+3537|LAN Party
+3538|Mark of Loyalty
+3539|Meet Me Mid
+3540|Meet the Pros
+3541|Mounted Warrior
+3542|Mr Sandman
+3543|My Sword Is Bigger Than Yours
+3544|Photobombers
+3545|Repping from Above
+3546|Rockstar
+3547|Sharing is Caring
+3548|Silver Offering I
+3549|Silver Offering II
+3550|Supporters
+3551|The True King of Newerth
+3552|United We Fight I
+3553|United We Fight II
+3554|United We Stand
+3555|We Are Heroes
+3556|Hunter Silhouette
+3557|Hero Alt- Hunter Silhouette
+3558|Hunter Calamity
+3559|Hero Alt- Hunter Calamity
+3560|Hunter Engineer
+3561|Hero Alt- Hunter Engineer
+3562|Hunter Tarot
+3563|Hero Alt- Hunter Tarot
+3564|Hunter Voodoo Jester
+3565|Hero Alt- Hunter Voodoo Jester
+3566|Trophy Draconis
+3567|Hero Alt- Trophy Draconis
+3568|Spectrum Paragon Magmus
+3569|Hero Alt- Spectrum Paragon Magmu
+3570|Magmus- Lava Surge Upgrade
+3571|Magmus- Steam Bath Upgrade
+3572|Magmus- Volcanic Touch
+3573|Magmus- Eruption Upgrade
+3574|Magmus- Carnage Counter
+3577|Trophy Tarot
+3578|Hero Alt- Trophy Tarot
+3579|Arcanium Armor Moira
+3580|Hero Alt- Arcanium Armor Moira
+3581|Shamrock Mistress
+3582|Hero Alt- Shamrock Mistress
+3583|Adkarna Hammerguard
+3584|Hero Alt- Adkarna Hammerguard
+3585|Argentus
+3586|Hero Alt- Argentus
+3587|Spirit Warrior
+3588|Hero Alt- Spirit Warrior
+3589|Dwarf Lord
+3590|Hero Alt- Dwarf Lord
+3591|Warrior King Midas
+3592|Hero Alt- Warrior King Midas
+3593|Easter Egg Ward
+3599|Harlequin Tarot
+3600|Hero Alt- Harlequin Tarot
+3601|Easter Egg Devourer
+3602|Hero Alt- Easter Egg Devourer
+3603|Oderr the Fiery Viking
+3604|Hero Alt- Oderr the Fiery Viking
+3605|Ravenna
+3606|Hero Alt- Ravenna
+3607|Easter Island Pebbles
+3608|Hero Alt-Easter Island Pebbles
+3615|Mastery Icon - Accursed
+3616|Mastery Icon - Aluna
+3617|Mastery Icon - Amun-Ra
+3618|Mastery Icon - Andromeda
+3619|Mastery Icon - Arachna
+3620|Mastery Icon - Armadon
+3621|Mastery Icon - Artesia
+3622|Mastery Icon - Artillery
+3623|Mastery Icon - Balphagore
+3624|Mastery Icon - Behemoth
+3625|Mastery Icon - Berzerker
+3626|Mastery Icon - Blacksmith
+3627|Mastery Icon - Blitz
+3628|Mastery Icon - Bloodhunter
+3629|Mastery Icon - Bombardier
+3630|Mastery Icon - Bramble
+3631|Mastery Icon - Bubbles
+3632|Mastery Icon - Bushwack
+3633|Mastery Icon - Calamity
+3634|Mastery Icon - Chronos
+3635|Mastery Icon - Circe the Deceiver
+3636|Mastery Icon - Corrupted Disciple
+3637|Mastery Icon - Cthulhuphant
+3638|Mastery Icon - Dampeer
+3639|Mastery Icon - Deadlift
+3640|Mastery Icon - Deadwood
+3641|Mastery Icon - Defiler
+3642|Mastery Icon - Demented Shaman
+3643|Mastery Icon - Devourer
+3644|Mastery Icon - Doctor Repulsor
+3645|Mastery Icon - Draconis
+3646|Mastery Icon - Drunken Master
+3647|Mastery Icon - Electrician
+3648|Mastery Icon - Ellonia
+3649|Mastery Icon - Emerald Warden
+3650|Mastery Icon - Empath
+3651|Mastery Icon - Engineer
+3652|Mastery Icon - Fayde
+3653|Mastery Icon - Flint Beastwood
+3654|Mastery Icon - Flux
+3655|Mastery Icon - Forsaken Archer
+3656|Mastery Icon - Gauntlet
+3657|Mastery Icon - Gemini
+3658|Mastery Icon - Geomancer
+3659|Mastery Icon - Glacius
+3660|Mastery Icon - Gravekeeper
+3661|Mastery Icon - Grinex
+3662|Mastery Icon - Gunblade
+3663|Mastery Icon - Hammerstorm
+3664|Mastery Icon - Hellbringer
+3665|Mastery Icon - Jeraziah
+3666|Mastery Icon - Kane
+3667|Mastery Icon - Keeper of the Forest
+3668|Mastery Icon - Kinesis
+3669|Mastery Icon - King Klout
+3670|Mastery Icon - Klanx
+3671|Mastery Icon - Kraken
+3672|Mastery Icon - Legionnaire
+3673|Mastery Icon - Lodestone
+3674|Mastery Icon - Lord Salforis
+3675|Mastery Icon - Magebane
+3676|Mastery Icon - Magmus
+3677|Mastery Icon - Maliken
+3678|Mastery Icon - Martyr
+3679|Mastery Icon - Master of Arms
+3680|Mastery Icon - Midas
+3681|Mastery Icon - Moira
+3682|Mastery Icon - Monarch
+3683|Mastery Icon - Monkey King
+3685|Mastery Icon - Moraxus
+3686|Mastery Icon - Myrmidon
+3687|Mastery Icon - Night Hound
+3688|Mastery Icon - Nitro
+3689|Mastery Icon - Nomad
+3690|Mastery Icon - Nymphora
+3691|Mastery Icon - Oogie
+3692|Mastery Icon - Ophelia
+3693|Mastery Icon - Pandamonium
+3694|Mastery Icon - Parallax
+3695|Mastery Icon - Parasite
+3696|Mastery Icon - Pearl
+3697|Mastery Icon - Pebbles
+3698|Mastery Icon - Pestilence
+3699|Mastery Icon - Pharaoh
+3700|Mastery Icon - Plague Rider
+3701|Mastery Icon - Pollywog Priest
+3702|Mastery Icon - Predator
+3703|Mastery Icon - Prisoner 945
+3704|Mastery Icon - Prophet
+3705|Mastery Icon - Puppet Master
+3706|Mastery Icon - Pyromancer
+3707|Mastery Icon - Rally
+3708|Mastery Icon - Rampage
+3709|Mastery Icon - Ravenor
+3710|Mastery Icon - Revenant
+3711|Mastery Icon - Rhapsody
+3712|Mastery Icon - Riftwalker
+3713|Mastery Icon - Riptide
+3714|Mastery Icon - Salomon
+3715|Mastery Icon - Sand Wraith
+3716|Mastery Icon - Scout
+3717|Mastery Icon - Shadowblade
+3718|Mastery Icon - Silhouette
+3719|Mastery Icon - Sir Benzington
+3720|Mastery Icon - Skrap
+3721|Mastery Icon - Slither
+3722|Mastery Icon - Solstice
+3723|Mastery Icon - Soul Reaper
+3724|Mastery Icon - Soulstealer
+3725|Mastery Icon - Succubus
+3727|Mastery Icon - Tarot
+3728|Mastery Icon - Tempest
+3729|Mastery Icon - The Chipper
+3730|Mastery Icon - The Dark Lady
+3731|Mastery Icon - The Gladiator
+3732|Mastery Icon - The Madman
+3734|Mastery Icon - Torturer
+3735|Mastery Icon - Tremble
+3736|Mastery Icon - Tundra
+3737|Mastery Icon - Valkyrie
+3738|Mastery Icon - Vindicator
+3739|Mastery Icon - Voodoo Jester
+3740|Mastery Icon - War Beast
+3741|Mastery Icon - Wildsoul
+3742|Mastery Icon - Witch Slayer
+3743|Mastery Icon - Wretched Hag
+3744|Mastery Icon - Zephyr
+3860|Iron Mastery Badge
+3861|Bronze Mastery Badge
+3887|Teal Water Balloon
+3888|Red Water Balloon
+3889|Yellow Water Balloon
+3890|Blue Water Balloon
+3891|Green Water Balloon
+3892|Teal Squirt Gun
+3893|Red Squirt Gun
+3894|Yellow Squirt Gun
+3895|Blue Squirt Gun
+3896|Green Squirt Gun
+3898|Hero- Shellshock
+3899|Songkran Blitz
+3900|Hero Alt- Songkran Blitz
+3901|Songkran Disciple
+3902|Hero Alt- Songkran Disciple
+3903|Songkran Hestia
+3904|Hero Alt- Songkran Hestia
+3905|Songkran Athena
+3906|Hero Alt- Songkran Athena
+3907|Songkran Archer
+3908|Hero Alt- Songkran Archer
+3909|Ol' Packsnail
+3910|Hero Alt- Ol' Packsnail
+3911|Crochetshock
+3912|Hero Alt- Crochetshock
+3913|Ferocious Leo
+3914|Hero Alt- Ferocious Leo
+3920|Mastery Icon - Shellshock
+3921|Songkran 2016
+3922|Big Head Kongor
+3926|Ascension Creep 1
+3927|Ascension Creep 2
+3928|Ascension Creep 3
+3930|Beam Me Up!
+3931|Orbital Strike
+3932|Ascension Boogie
+3933|Lookout Ward
+3934|Vizmo Ward
+3935|Sentry Ward
+3936|Hyperdrive courier
+3937|Gizmo courier
+3938|Drone courier
+3939|Ascension Announcer
+3940|Ascension Armadon
+3941|Hero Alt- Ascension Armadon
+3942|Ascension Pharaoh
+3943|Hero Alt- Ascension Pharaoh
+3944|Ascension Parallax
+3945|Hero Alt- Ascension Parallax
+3946|Red Scorpio Slither
+3947|Hero Alt- Red Scorpio Slither
+3948|Seasick Balphagore
+3949|Hero Alt- Seasick Balphagore
+3950|Ascension Parasite
+3951|Hero Alt- Ascension Parasite
+3952|Ascension Magmus
+3953|Hero Alt- Ascension Magmus
+3954|Trophy Scout
+3955|Hero Alt- Trophy Scout
+3956|Ascension Chat Symbol
+3957|HoN Tour 2016 Merrick
+3958|HoN Tour 2016 Epicenter
+3959|HoN Tour 2016 Doctor Repulsor
+3975|Spring Break Solstice
+3976|Hero Alt- Spring Break Solstice
+3977|Swagmus
+3978|Hero Alt- Swagmus
+3979|ALPHA Myrmidon
+3980|Hero Alt- ALPHA Myrmidon
+3981|ALPHA Blood Hunter
+3982|Hero Alt- ALPHA Blood Hunter
+3983|ALPHA Thunderbringer
+3984|Hero Alt- APEX Thunderbringer
+3985|Ascension Defiler
+3986|Hero Alt- Ascension Defiler
+3987|Ascension Soulstealer
+3988|Hero Alt- Ascension Soulstealer
+3989|1 Year Vet
+3990|2 Year Vet
+3991|3 Year Vet
+3992|4 Year Vet
+3993|5 Year Vet
+3994|Beta Warrior
+3995|Eat Sleep HoN Bronze
+3996|Eat Sleep HoN Gold
+3997|Eat Sleep HoN Grey
+3998|Eat Sleep HoN Silver
+3999|Eat Sleep HoN White
+4008|Ascension Dr. Repulsor
+4009|Hero Alt- Ascension Dr. Repulsor
+4010|Ascension Fayde
+4011|Hero Alt- Ascension Fayde
+4012|ALPHA Bubbles
+4013|Hero Alt- ALPHA Bubbles
+4014|ALPHA Tundra
+4015|Hero Alt- ALPHA Tundra
+4016|ALPHA Predator
+4017|Hero Alt- ALPHA Predator
+4019|Ascension Dark Lady
+4020|Hero Alt- Ascension Dark Lady
+4021|Ascension Salomon
+4022|Hero Alt- Ascension Salomon
+4023|Ascension Artillery
+4024|Hero Alt- Ascension Artillery
+4025|Riftspawn Deadlift
+4026|Hero Alt- Riftspawn Deadlift
+4027|Black Ice Ellonia
+4028|Hero Alt- Black Ice Ellonia
+4029|Dark Mana Mage
+4030|Hero Alt- Dark Mana Mage
+4031|Goalie Lodestone
+4032|Hero Alt- Goalie Lodestone
+4033|Sudden Death Kane
+4034|Hero Alt- Sudden Death Kane
+4035|Stonewall Pebbles
+4036|Hero Alt- Stonewall Pebbels
+4037|Soccer Announcer Pack
+4052|Soccer Pestilence
+4053|Hero Alt- Soccer Pestilence
+4054|Soccer Geomancer
+4055|Hero Alt- Soccer Geomancer
+4056|Soccer Andromeda
+4057|Hero Alt- Soccer Andromeda
+4058|Anhur
+4059|Hero Alt- Anhur
+4060|Osiris Reborn
+4061|Hero Alt- Osiris Reborn
+4062|Breakaway Monkey King
+4063|Hero Alt- Breakaway Monkey King
+4064|Winger Zephyr
+4065|Hero Alt- Winger Zephyr
+4066|Coach Klout
+4067|Hero Alt- Coach Klout
+4068|Streaker Courier
+4069|Floodlight Ward
+4070|Penalty Card Ward
+4071|Killer Ball Taunt
+4080|Arsin Pyromancer
+4081|Hero Alt- Arsin Pyromancer
+4082|Daemon Highlord
+4083|Hero Alt- Daemon Highlord
+4084|Pandora Riftwalker
+4085|Hero Alt- Pandora Riftwalker
+4086|Captain of the Royal Guard
+4087|Hero Alt- Captain of the Royal G
+4088|Ceremonial Armor Jeraziah
+4089|Hero Alt- Ceremonial Armor J
+4090|General
+4091|Hero Alt- General
+4096|Hero- Ichor
+4097|Umbra
+4098|Hero Alt- Umbra
+4099|Aegis
+4100|Hero Alt- Aegis
+4101|Vuvuzela Bushwack
+4102|Hero Alt- Vuvuzela Bushwack
+4103|Lion of the Gods Hercules
+4104|Hero Alt- Lion of the Gods H
+4105|The Dark Consort
+4106|Hero Alt- The Dark Consort
+4107|Royal Guardsman
+4108|Hero Alt- Royal Guardsman
+4109|Gryphon Courier
+4116|Demon Courier
+4117|Bloodrush
+4118|Life Leech
+4119|Transfusion
+4120|Saint's Blood
+4121|Mastery Icon - Ichor
+4127|Mother of Dragons
+4128|Hero Alt- Mother of Dragons
+4129|Reaper
+4130|Hero Alt- Reaper
+4131|Dark Lightninglord
+4132|Hero Alt- Dark Lightninglord
+4133|Knockout Gauntlet
+4134|Hero Alt- Knockout Gauntlet
+4136|Cyborg
+4137|Hero Alt- Cyborg
+4138|Esper
+4139|Hero Alt- Esper
+4140|Velocity
+4141|Hero Alt- Velocity
+4142|Angel Style Prisoner
+4143|Hero Alt- Angel Style Prisoner
+4144|Prince Salforis
+4145|Hero Alt- Prince Salforis
+4151|Binder
+4152|Notebook
+4153|Pen
+4154|Scissors
+4155|Deep Sea Riptide
+4156|Hero Alt- Deep Sea Riptide
+4157|Montu-Ra
+4158|Hero Alt- Montu-Ra
+4159|Nuri and Bryce
+4160|Hero Alt- Nuri and Bryce
+4161|Aurealis
+4162|Hero Alt- Aurealis
+4163|Cyber Assassin
+4164|Hero Alt- Cyber Assassin
+4165|Cyberian Husky
+4166|Hero Alt- Cyberian Husky
+4167|Da Qiao
+4168|Hero Alt- Da Qiao
+4169|Xiao Qiao
+4170|Hero Alt- Xiao Qiao
+4171|Huang Zhong
+4172|Hero Alt- Huang Zhong
+4173|Xia Hou Dun
+4174|Hero Alt- Xia Hou Dun
+4175|Si Ma Yi
+4176|Hero Alt- Si Ma Yi
+4177|Zhao Yun
+4178|Hero Alt- Zhao Yun
+4180|Battlebringer
+4181|Hero Alt- Battlebringer
+4182|Trickster Prophet
+4183|Hero Alt- Trickster Prophet
+4184|The Green Lady Defiler
+4185|Hero Alt- The Green Lady Defiler
+4186|Haunted House Announcer
+4192|Huang Zhong (EN)
+4193|Xia Hou Dun (EN)
+4194|Si Ma Yi (EN)
+4195|Zhao Yun (EN)
+4196|Angel of Death
+4197|Hero Alt- Angel of Death
+4198|Lunari
+4199|Hero Alt- Lunari
+4200|Misery
+4201|Hero Alt- Misery
+4202|Laboratory Accursed
+4203|Hero Alt- Laboratory Accursed
+4215|Bronze Key
+4216|Silver Key
+4217|Gold Key
+4218|Diamond Key
+4219|Merrick's Key
+4221|Cyber Vanya
+4222|Hero Alt- Cyber Vanya
+4223|Cyber Artillery
+4224|Hero Alt- Cyber Artillery
+4225|Silver Mastery Badge
+4226|Khamsin
+4227|Hero Alt- Khamsin
+4228|Shaytan
+4229|Hero Alt- Shaytan
+4230|Dreadmace
+4231|Hero Alt- Dreadmace
+4282|Cyber Fayde
+4283|Hero Alt- Cyber Fayde
+4289|Hero- Apex
+4290|Daemon Dragoon
+4291|Blood Fiend
+4292|Hero Alt- Daemon Dragoon
+4293|Hero Alt- Blood Fiend
+4294|Scourge Trooper
+4295|Hero Alt- Scourge Trooper
+4297|Sanctum
+4298|Hero Alt- Sanctum
+4299|Blade of Blackwal
+4300|Hero Alt- Blade of Blackwal
+4301|The Iron King
+4302|Hero Alt- The Iron King
+4403|Cyber Color
+4404|Hero- Adrenaline
+4405|Mastery Icon - Adrenaline
+4413|Christmas Chronos
+4414|Hero Alt- Christmas Chronos
+4415|Winter Shaman
+4416|Hero Alt- Winter Shaman
+4417|Flint Who Stole Xmas
+4418|Hero Alt- Flint Who Stole Xmas
+4419|Kannibal
+4420|Hero Alt- Kannibal
+4421|Gory Vanguard
+4422|Hero Alt- Gory Vanguard
+4423|Bloodstorm
+4424|Hero Alt- Bloodstorm
+4425|Six Eared Macaque
+4426|Hero Alt- Six Eared Macaque
+4427|Firestorm
+4428|Hero Alt- Firestorm
+4429|Christmas Monster
+4430|Snowman
+4431|Flying Reindeer
+4432|Bad Present Taunt
+4433|Zenith
+4434|Hero Alt- Zenith
+4435|Nadir
+4436|Hero Alt-Nadir
+4437|Miku Announcer
+4438|Xmas Spirit Hades
+4439|Hero Alt- Xmas Spirit Hades
+4440|Mephisto Myrmidon
+4441|Hero Alt- Mephisto Myrmidon
+4442|Catnip Night Hound
+4443|Hero Alt- Catnip Night Hound
+4444|Circus Bear Goldie
+4445|Hero Alt- Circus Bear Goldie
+4446|Lion Tamer Wildsoul
+4447|Hero Alt- Lion Tamer Wildsoul
+4448|Big Top Benzi
+4449|Hero Alt- Big Top Benzi
+4450|Return of MsPudding
+4467|Lion Dance Disciple
+4468|Hero Alt- Lion Dance Disciple
+4469|God of Fortune
+4470|Hero Alt- God of Fortune
+4471|Doctor Firecracker
+4472|Hero Alt- Doctor Firecracker
+4473|Yuanri
+4474|Hero Alt- Yuanri
+4475|Mastery Icon - Apex
+4477|Trophy Emerald Warden (Basic)
+4478|Hero Alt- Trophy EmeraldWarden
+4484|Trophy Emerald Warden (Advanced)
+4485|Trophy Emerald Warden (Elite)
+4486|CoN Season 1 Normal
+4487|CoN Season 1 Casual
+4491|Master of Hearts
+4492|Hero Alt- Master of Hearts
+4493|Prince Charming
+4494|Hero Alt- Prince Charming
+4495|Yin and Yang
+4496|Hero Alt- Yin and Yang
+4497|Mech Huntress
+4498|Hero Alt- Mech Huntress
+4507|Popcorn
+4508|Hero Alt- Popcorn
+4509|Draco
+4510|Hero Alt- Draco
+4511|Ion
+4512|Hero Alt- Ion
+4513|Hack
+4514|Hero Alt- Hack
+4515|Krasue
+4516|Hero Alt- Krasue
+4517|Mo-Phi
+4518|Hero Alt- Mo-Phi
+4519|Krahang
+4520|Hero Alt- Krahang
+4521|Chocolate Magmousse
+4522|Hero Alt- Chocolate Magmousse
+4523|Easter Elemental
+4524|Hero Alt- Easter Elemental
+4527|Fusion Ra
+4528|Hero Alt- Fusion Ra
+4529|Keeper of the blossoms
+4530|Hero Alt- Keeper of the blossoms
+4531|Songkran Bomb (EN)
+4532|Hero Alt- Songkran Bomb
+4533|Songkran Adrenaline (EN)
+4534|Hero Alt- Songkran Adrenaline
+4535|Chuck Pebbles
+4536|Hero Alt- Chuck Pebbles
+4537|Grace Nymphora
+4538|Hero Alt- Grace Nymphora
+4539|Nang Tani
+4540|Hero Alt- Nang Tani
+4541|Pret
+4542|Hero Alt- Pret
+4572|Deep Poison Slither
+4573|Hero Alt- Deep Poison Slither
+4575|Songkran Bomb
+4576|Songkran Adrenaline
+4590|Songkran Slayer (EN)
+4591|Hero Alt- Songkran Slayer
+4592|Songkran Slayer
+4593|Plushie Behe
+4594|Songkran Grinex
+4595|Hero Alt- Songkran Grinex
+4596|Songkran Grinex (EN)
+4597|Songkran Shellshock
+4598|Hero Alt- Songkran Shellshock
+4599|Songkran Shellshock (EN)
+4600|Hero Alt- Plushie Behe
+4601|Misfit Behe
+4603|Wendigo
+4604|Hero Alt- Wendigo
+4612|Hero Alt- Misfit Behe
+4613|Plushie Night Hound
+4614|Hero Alt- Plushie Night Hound
+4615|Misfit Night Hound
+4616|Hero Alt- Misfit Night Hound
+4617|EXO Monarch
+4618|Hero Alt- EXO Monarch
+4619|Fusion Maliken
+4620|Hero Alt- Fusion Maliken
+4621|Plushie Devo
+4622|Hero Alt- Plushie Devo
+4623|Misfit Devo
+4624|Hero Alt- Misfit Devo
+4625|Trophy Nymphora (Basic)
+4626|Hero Alt- Trophy Nymphora
+4627|Trophy Nymphora (Advanced)
+4629|Trophy Nymphora (Elite)
+4634|Gold Mastery Badge
+4635|Epic Mastery Badge
+4636|Plushie Cthulu
+4637|Hero Alt- Plushie Cthulu
+4638|Misfit Cthulu
+4639|Hero Alt- Misfit Cthulu
+4640|Plushie Pesti
+4641|Hero Alt- Plushie Pesti
+4642|Misfit Pesti
+4643|Hero Alt- Misfit Pesti
+4644|Gunmaiden
+4645|Hero Alt- Gunmaiden
+4646|Maritime Legionnaire
+4647|Hero Alt- Maritime Legionnaire
+4648|Forsaken Siren
+4649|Hero Alt- Forsaken Siren
+4650|The Emerald Princess
+4651|Hero Alt- The Emerald Princess
+4652|Nuclear Parasite
+4653|Hero Alt- Nuclear Parasite
+4654|Plushie Deadwood
+4655|Hero Alt- Plushie Deadwood
+4656|Misfit Deadwood
+4657|Hero Alt- Misfit Deadwood
+4658|Plushie Panda
+4659|Hero Alt- Plushie Panda
+4660|Misfit Panda
+4661|Hero Alt- Misfit Panda
+4662|All Hells Angel
+4663|Hero Alt- All Hells Angel
+4664|Archimedes Calamity
+4665|Hero Alt- Archimedes Calamity
+4666|Plushie Myrmidon
+4667|Hero Alt- Plushie Myrmidon
+4668|Misfit Myrmidon
+4669|Hero Alt- Misfit Myrmidon
+4670|Plushie Bubbles
+4671|Hero Alt- Plushie Bubbles
+4672|Misfit Bubbles
+4673|Hero Alt- Misfit Bubbles
+4674|EXO Soulstealer
+4675|Hero Alt- EXO Soulstealer
+4676|Vardik Scout
+4677|Hero Alt- Vardik Scout
+4678|Incubus
+4679|Hero Alt- Incubus
+4680|CoN Season 2 Normal
+4681|CoN Season 2 Casual
+4735|Docile Plushie
+4736|Naughty Misfit
+4737|Developing Tribe
+4738|Expanding Tribe
+4739|Flourishing Tribe
+4740|Established Tribe
+4741|Chieftain Of The Tribe
+4747|Monkey Singer
+4748|Hero Alt- Monkey Singer
+4749|Wildfire Glacius
+4750|Hero Alt- Wildfire Glacius
+4751|Mutineer Kane
+4752|Hero Alt- Mutineer Kane
+4754|Hero- Warchief
+4755|Hex
+4756|Hero Alt- Hex
+4757|Purgatory
+4758|Hero Alt- Purgatory
+4775|The Gentleman Killer
+4776|Hero Alt- The Gentleman Killer
+4777|Dragoness
+4778|Hero Alt- Dragoness
+4779|El Maestro
+4780|Hero Alt- El Maestro
+4785|Mastery Icon - Warchief
+4797|Punk Swifty Skill 1 upgrade
+4798|Punk Swifty Skill 2 upgrade
+4799|Punk Swifty Skill 3 upgrade
+4800|Punk Swifty Skill 4 upgrade
+4801|Punk Valk Skill 1 upgrade
+4802|Punk Valk Skill 2 upgrade
+4803|Punk Valk Skill 3 upgrade
+4804|Punk Valk Skill 4 upgrade
+4805|Punk Nomad Skill 1 upgrade
+4806|Punk Nomad Skill 2 upgrade
+4807|Punk Nomad Skill 3 upgrade
+4808|Punk Nomad Skill 4 upgrade
+4809|Punk Smith Skill 1 upgrade
+4810|Punk Smith Skill 2 upgrade
+4811|Punk Smith Skill 3 upgrade
+4812|Punk Smith Skill 4 upgrade
+4813|Punk Pyro Skill 1 upgrade
+4814|Punk Pyro Skill 2 upgrade
+4815|Punk Pyro Skill 3 upgrade
+4816|Punk Pyro Skill 4 upgrade
+4817|Punk Hammer
+4818|Hero Alt- Punk Hammer
+4819|Punk Ravenor
+4820|Hero Alt- Punk Ravenor
+4821|Punk Rampage
+4822|Hero Alt- Punk Rampage
+4823|Punk Pyro
+4824|Hero Alt- Punk Pyro
+4825|Punk Smith
+4826|Hero Alt- Punk Smith
+4827|Punk Nomad
+4828|Hero Alt- Punk Nomad
+4829|Punk Valk
+4830|Hero Alt- Punk Valk
+4838|Punk Swifty
+4839|Hero Alt- Punk Swifty
+4840|Punk Tough
+4841|Punk Good
+4842|Punk Sassy
+4843|Punk Cool
+4844|Punk Sexy
+4845|Punk Explosive
+4846|Punk Deadly
+4847|Punk Courier
+4848|Punk Ward
+4849|Punk Announcer
+4850|Punk Taunt
+4851|Punk Power
+4852|Punk Circle Upgrade
+4853|Punk Creep
+4854|Punk Hero
+4855|Punk Star
+4856|Punk Master
+4857|Punk Flint
+4858|Hero Alt- Punk Flint
+4859|Punk Chronos
+4860|Hero Alt- Punk Chronos
+4861|The Sculptor
+4862|Hero Alt- The Sculptor
+4864|HoN WTF
+4865|Rhapsody Hatsune Miku Ver
+4866|Hero Alt- Rhapsody Hatsune Miku Ver
+4879|Firefighter Klanx
+4880|Hero Alt- Firefighter Klanx
+4881|Firefighter Shaman
+4882|Hero Alt- Firefighter Shaman
+4884|Miku TP effect
+4885|Miku Ward
+4886|Miku Taunt
+4887|Tutankhamun
+4888|Hero Alt- Tutankhamun
+4897|Fusion Hunter
+4898|Vice
+4899|Leviathan
+4900|Trophy Cthulhu (Basic)
+4901|Hero Alt- Trophy Cthulhu
+4902|Trophy Cthulhu (Advanced)
+4903|Trophy Cthulhu (Elite)
+4904|CoN Season 3 Normal
+4905|CoN Season 3 Casual
+4906|Tesla Cannon Nitro
+4907|Hero Alt- Tesla Cannon Nitro
+4908|Hero Alt- Fusion Hunter
+4909|Hero Alt- Vice
+4910|Hero Alt- Leviathan
+4911|E-San Announcer
+4924|Onmyoji
+4925|Hero Alt- Onmyoji
+4926|Yokai Arachna
+4927|Hero Alt- Yokai Arachna
+4928|Bajutsu Benzi
+4929|Hero Alt- Bajutsu Benzi
+4930|Force of Nature
+4931|Hero Alt- Force of Nature
+4932|HLL Champ
+4933|HLL Staff
+4938|Moon
+4939|Hero Alt- Moon
+4940|Mercury
+4941|Hero Alt- Mercury
+4942|Yokai Salomon
+4943|Hero Alt- Yokai Salomon
+4945|Hero- Sapphire
+4946|Picaroon Sapphire
+4947|Hero Alt- Picaroon Sapphire
+4948|Kinetic Sapphire
+4949|Hero Alt- Kinetic Sapphire
+4950|Mars
+4951|Hero Alt- Mars
+4952|Europa
+4953|Hero Alt- Europa
+4954|Raijin
+4955|Hero Alt- Raijin
+4962|Mastery Icon - Sapphire
+4964|CtC Sapphire and Warchief 1
+4965|CtC Sapphire and Warchief 2
+4966|CtC Sapphire and Warchief 3
+4967|CtC Sapphire and Warchief 4
+4968|CtC Sapphire and Warchief 5
+4969|CtC Sapphire and Warchief 6
+4970|CtC Sapphire and Warchief 7
+4971|CtC Sapphire and Warchief 8
+4972|CtC Sapphire and Warchief 9
+4973|CtC Sapphire and Warchief 10
+4974|CtC Sapphire and Warchief 11
+4975|CtC Sapphire and Warchief 12
+4976|CtC Sapphire and Warchief 13
+4977|CtC Sapphire and Warchief 14
+4978|CtC Sapphire and Warchief 15
+4984|Volunteer Winner
+4985|RCT_member
+4986|Bronze Chocolate Bar
+4987|Silver Chocolate Bar
+4988|Gold Chocolate Bar
+4989|Diamond Chocolate Bar
+4999|Noppamas Bubbles
+5000|Hero Alt- Noppamas Bubbles
+5001|Arma Donna
+5002|Hero Alt- Arma Donna
+5003|Fireheart
+5004|Hero Alt- Fireheart
+5005|EXO Behe
+5012|Drunken Moonster
+5013|Hero Alt- Drunken Moonster
+5014|Venus
+5015|Hero Alt- Venus
+5016|Prince Polly
+5017|Hero Alt- Prince Polly
+5018|HoN Tour Cthulhu
+5019|Hero Alt- HoN Tour Cthulhu
+5020|Trophy Bubbles (Basic)
+5021|Hero Alt- Trophy Bubbles
+5022|Trophy Bubbles (Advanced)
+5024|Trophy Bubbles (Elite)
+5030|Bronze Season 4
+5031|Bronze Season 5
+5032|Bronze Season 6
+5033|Bronze Season 7
+5034|Bronze Season 8
+5035|Bronze Season 9
+5036|Silver Season 4
+5037|Silver Season 5
+5038|Silver Season 6
+5039|Silver Season 7
+5040|Silver Season 8
+5041|Silver Season 9
+5042|Gold Season 4
+5043|Gold Season 5
+5044|Gold Season 6
+5045|Gold Season 7
+5046|Gold Season 8
+5047|Gold Season 9
+5048|Diamond Season 4
+5049|Diamond Season 5
+5050|Diamond Season 6
+5051|Diamond Season 7
+5052|Diamond Season 8
+5053|Diamond Season 9
+5055|Legendary Season 5
+5056|Legendary Season 6
+5057|Legendary Season 7
+5058|Legendary Season 8
+5059|Legendary Season 9
+5061|Immortal Season 5
+5062|Immortal Season 6
+5063|Immortal Season 7
+5064|Immortal Season 8
+5065|Immortal Season 9
+5066|2 Time Immortal
+5067|3 Time Immortal
+5068|4 Time Immortal
+5069|5 Time Immortal
+5070|6 Time Immortal
+5071|7 Time Immortal
+5072|8 Time Immortal
+5073|9 Time Immortal
+5115|Pixel Power
+5116|Techromancer
+5117|Hero Alt- Techromancer
+5118|Beast Predator
+5119|Hero Alt- Beast Predator
+5120|Beauty Empath
+5121|Hero Alt- Beauty Empath
+5122|Queen of Adkarna
+5123|Hero Alt- Queen of Adkarna
+5126|Pebbles Tier ONE
+5127|Pebbles Tier TWO
+5128|Pebbles Tier THREE
+5129|CoN Season4 Normal
+5130|CoN Season4 Casual
+5139|Hero Alt- Pebbles Tier ONE
+5140|Hero Alt- Pebbles Tier TWO
+5141|Hero Alt- Pebbles Tier THREE
+5144|Vampeera
+5145|Hero Alt- Vampeera
+5146|Christmas Solstice
+5147|Hero Alt- Christmas Solstice
+5148|Plumb Crazy Zerker
+5149|Hero Alt- Plumb Crazy Zerker
+5150|Puzzler
+5151|Hero Alt- Puzzler
+5152|8 Bit TP Effect
+5160|Short Fuse Bomber
+5161|Hero Alt- Short Fuse Bomber
+5162|Power-Up Blitz
+5163|Hero Alt- Power-Up Blitz
+5164|Storm Daughters
+5165|Hero Alt- Storm Daughters
+5166|Tumbler
+5167|Hero Alt- Tumbler
+5169|Hero- Goldenveil
+5170|Lurx
+5171|Hero Alt- Lurx
+5172|Copperhead
+5173|Hero Alt- Copperhead
+5180|Mastery Icon - Goldenveil
+5182|Swami of Swords 1
+5183|Swami of Swords 2
+5184|Swami of Swords 3
+5185|Candy Cane
+5191|Gamerblade
+5192|Hero Alt- Gamerblade
+5193|Master of Commandos
+5194|Hero Alt- Master of Commandos
+5195|Deranger
+5196|Hero Alt- Deranger
+5197|Professor Tick Tock
+5198|Hero Alt- Professor Tick Tock
+5199|Beast King
+5200|Hero Alt- Beast King
+5209|Sin Slayer
+5210|Hero Alt- Sin Slayer
+5211|Jiangshi Devo
+5212|Hero Alt- Jiangshi Devo
+5213|Scylla
+5214|Hero Alt- Scylla
+5215|Elder Rift Tempest
+5216|Hero Alt- Elder Rift Tempest
+5219|P-800
+5220|Hero Alt- P800
+5233|Contessa Raze
+5234|Hero Alt- Contessa Raze
+5235|Sakura
+5236|Hero Alt- Sakura
+5237|Kojin
+5238|Hero Alt- Kojin
+5239|Prophet Prince
+5240|Hero Alt- Prophet Prince
+5241|Shinobi Monkey King
+5242|Hero Alt- Shinobi Monkey King
+5244|Kusanagi Gladiator
+5245|Hero Alt- Kusanagi Gladiator
+5246|Cyber Ravenor
+5247|Hero Alt- Cyber Ravenor
+5248|Plinko Smith
+5250|Empath Tier ONE
+5251|Hero Alt- Empath Tier ONE
+5252|Empath Tier TWO
+5253|Hero Alt- Empath Tier TWO
+5254|Empath Tier THREE
+5255|Hero Alt- Empath Tier THREE
+5269|Keybreaker
+5271|Locksmasher
+5273|Hannya Blood Hunter
+5275|CoN 6 Silver
+5276|CoN 6 Gold
+5277|CoN 6 Diamond
+5278|CoN 6 Legendary
+5279|CoN 6 Immortal
+5281|CoN Season5 Normal
+5282|CoN Season5 Casual
+5290|Songkran Nomad (EN)
+5291|Hero Alt- Songkran Nomad
+5292|Songkran TP
+5293|Songkran Taunt
+5294|HoNWorld Nomad
+5295|Hero Alt- HoNWorld Nomad
+5296|HoNWorld Vindicator
+5297|Hero Alt- HoNWorld Vindicator
+5298|F.L.E.X Silhouette
+5299|Hero Alt- F.L.E.X Silhouette
+5300|F.L.E.X Legionnaire
+5301|Hero Alt- F.L.E.X Legionnaire
+5315|Songkran Nomad
+5323|F.L.E.X Flint
+5324|Hero Alt- F.L.E.X Flint
+5325|F.L.E.X Bushwack
+5326|Hero Alt- F.L.E.X Bushwack
+5327|F.L.E.X Behemoth
+5328|Hero Alt- F.L.E.X Behemoth
+5329|F.L.E.X Hammerstorm
+5330|Hero Alt- F.L.E.X Hammerstorm
+5331|Songkran Goldenveil (EN)
+5332|Songkran Goldenveil
+5333|Hero Alt- Songkran Goldenveil
+5334|Songkran Salforis (EN)
+5335|Songkran Salforis
+5336|Hero Alt- Songkran Salforis
+5337|Songkran Benzi (EN)
+5338|Songkran Benzi
+5339|Hero Alt- Songkran Benzi
+5340|Songkran Pharaoh (EN)
+5341|Songkran Pharaoh
+5342|Hero Alt- Songkran Pharaoh
+5347|Osho
+5348|Master Ka
+5349|Mastery Icon - Chi
+5350|Hero Alt- Osho
+5351|Hero Alt- Master Ka
+5359|Deathbloom
+5360|Hero Alt- Deathbloom
+5361|Painkiller
+5362|Hero Alt- Painkiller
+5363|Hero- Chi
+5371|Yumi
+5372|Hero Alt- Yumi
+5373|Wildcat
+5374|Hero Alt- Wildcat
+5375|Cruxlord
+5376|Hero Alt- Cruxlord
+5377|Shikigami
+5378|High Roller
+5391|Azure Dragon
+5392|Hero Alt- Azure Dragon
+5393|White Tiger
+5394|Hero Alt- White Tiger
+5395|Carhop Tarot
+5396|Hero Alt- Carhop Tarot
+5397|Nebula
+5398|Hero Alt- Nebula
+5407|Vermilion Bird
+5408|Hero Alt- Vermilion Bird
+5409|Black Tortoise
+5410|Hero Alt- Black Tortoise
+5411|Plume Rider
+5412|Hero Alt- Plume Rider
+5437|Kyugo
+5438|Hero Alt- Kyugo
+5439|Saji
+5440|Hero Alt- Saji
+5441|Trophy Chipper Tier ONE
+5442|Hero Alt- Trophy Chipper Tier ONE
+5443|Trophy Chipper Tier TWO
+5444|Hero Alt- Trophy Chipper Tier TWO
+5445|Trophy Chipper Tier THREE
+5446|Hero Alt- Trophy Chipper Tier THREE
+5447|Wing-Back Dampeer
+5448|Hero Alt- Wing-Back Dampeer
+5449|The Playmaker
+5450|Hero Alt- The Playmaker
+5451|General Noroi
+5452|Hero Alt- General Noroi
+5453|Sha Wujing
+5454|Hero Alt- Sha Wujing
+5455|Wild Sbornaya
+5457|2018 World Cup Announcer
+5458|World Cup Soccer TP
+5459|CoN 7 Silver
+5460|CoN 7 Gold
+5461|CoN 7 Diamond
+5462|CoN 7 Legendary
+5463|CoN 7 Immortal
+5464|CoN Season 6 Normal
+5465|CoN Season 6 Casual
+5470|Ol' Briarpatch
+5471|Hero Alt- Ol' Briarpatch
+5472|Bloodshadow
+5473|Hero Alt- Bloodshadow
+5474|Mecha Mermaid
+5475|Hero Alt- Mecha Mermaid
+5476|Exiled Circe
+5477|Hero Alt- Exiled Circe
+5478|Punk Dr. Repulsor
+5479|Hero Alt- Punk Dr. Repulsor
+5480|Punk Pollywog
+5481|Hero Alt- Punk Pollywog
+5482|Punk Repulsor Skill 1 upgrade
+5483|Punk Repulsor Skill 2 upgrade
+5484|Punk Repulsor Skill 3 upgrade
+5485|Punk Repulsor Skill 4 upgrade
+5486|Punk Pollywog Skill 1 upgrade
+5487|Punk Pollywog Skill 2 upgrade
+5488|Punk Pollywog Skill 3 upgrade
+5489|Punk Pollywog Skill 4 upgrade
+5490|Punk TP
+5494|Soulchiller
+5495|Hero Alt- Soulchiller
+5496|Punk Fly
+5497|Punk Smile
+5498|Punk Hero 2018
+5499|Punk Star 2018
+5500|Punk Master 2018
+5507|Cake Snake
+5508|Hero Alt- Cake Snake
+5509|Birthday Basher
+5510|Hero Alt- Birthday Basher
+5512|Mastery Icon - Mimix
+5513|Hero- Mimix
+5514|Unity
+5515|Hero Alt- Unity
+5516|Severance
+5517|Hero Alt- Severance
+5530|Queen of Hearts
+5531|Hero Alt- Queen of Hearts
+5532|Wraith of Diamonds
+5533|Hero Alt- Wraith of Diamonds
+5534|Poker Taunt
+5535|HoN Lady - FFxy
+5542|Blade of Spades
+5543|Hero Alt- Blade of Spades
+5544|Burn Club Pyro
+5545|Hero Alt- Burn Club Pyro
+5546|Deuces
+5547|Hero Alt- Deuces
+5583|Oogie Tier ONE
+5584|Oogie Tier TWO
+5585|Oogie Tier THREE
+5586|Killer Kraken
+5587|Hero Alt- Killer Kraken
+5588|Aluna Red Riding Hood
+5590|Big Bad MoA
+5591|Hero Alt- Big Bad MoA
+5592|CoN 8 Silver
+5593|CoN 8 Gold
+5594|CoN 8 Diamond
+5595|CoN 8 Legendary
+5596|CoN 8 Immortal
+5597|CoN Season 7 Normal
+5598|CoN Season 7 Casual
+5599|Hero Alt- Oogie Tier ONE
+5600|Hero Alt- Oogie Tier TWO
+5601|Hero Alt- Oogie Tier THREE
+5603|Suzaku Swiftblade
+5604|Hero Alt- Suzaku Swiftblade
+5605|Prodigy King
+5606|Hero Alt- Prodigy King
+5607|Volto Maliken
+5608|Hero Alt- Volto Maliken
+5609|Hummingbird
+5610|Hero Alt- Hummingbird
+5611|Little Benny
+5612|Hero Alt- Little Benny
+5613|Geosynch Sapphire
+5614|Hero Alt- Geosynch Sapphire
+5625|Pumpkin Party Pearl
+5626|Hero Alt- Pumpkin Party Pearl
+5627|Lord Samhain
+5628|Hero Alt- Lord Samhain
+5629|Roninveil
+5630|Hero Alt- Roninveil
+5631|Dark Bloody Halloween
+5646|Chronos Tier ONE
+5647|Hero Alt- Chronos Tier ONE
+5648|Chronos Tier TWO
+5649|Hero Alt- Chronos Tier TWO
+5650|Chronos Tier THREE
+5651|Hero Alt- Chronos Tier THREE
+5652|CoN 9 Silver
+5653|CoN 9 Gold
+5654|CoN 9 Diamond
+5655|CoN 9 Legendary
+5656|CoN 9 Immortal
+5657|Pill Popper Flint
+5658|Hero Alt- Pill Popper Flint
+5659|Diamante
+5660|Hero Alt- Diamante
+5661|Santa's Little Archer
+5662|Hero Alt- Santa's Little Archer
+5663|CoN Season 8 Casual
+5664|CoN Season 8 Normal
+5665|Surprise World Gingerbread
+5670|Adrenaline High Roller
+5671|Hero Alt- Adrenaline High Roller
+5672|Azrael
+5673|Hero Alt- Azrael
+5674|Sword Dancer Magebane
+5675|Hero Alt- Sword Dancer Magebane
+5721|Throwback Monkey King
+5722|Throwback Tarot
+5740|Bronze Season 10
+5741|Silver Season 10
+5742|Gold Season 10
+5743|Diamond Season 10
+5744|Lengendary Season 10
+5745|Immortal Season 10
+5760|Mudblood
+5761|Dark Witch
+5770|Bronze Season 11
+5771|Silver Season 11
+5772|Gold Season 11
+5773|Diamond Season 11
+5774|Legendary Season 11
+5775|Immortal Season 11
+5792|Dark Pink Rose
+5793|HoNiversary Sublime
+5794|Trivia Master
+5795|Sweetmeat
+5803|Aluna (CN)
+5804|Aluna (CN)
+5805|HoNiversary (10th)
+5806|Jade Macaque
+5807|Jade Macaque
+5808|Doge Anubis
+5809|Doge Anubis
+5810|Demon Hunter Artillery
+5811|Demon Hunter Artillery
+5816|Santa Bombardier
+5818|Empath (CN)
+5819|Empath (CN)
+5820|Rhapsody (CN)
+5821|Rhapsody (CN)
+5822|Throwback Riptide
+5824|Throwback Bramble
+5825|Thor (HD)
+5826|Loki (HD)
+5828|Abyss Draco
+5829|Frostshard Ellonia
+5831|Throwback Tremble
+6000|Joker League
+6001|Polar Opposite Flux
+6002|Chord Goddess Rhapsody
+6003|Shadowfang Dampeer
+6004|Kinesia (HD)
+6005|Dragonborn
+6006|Challenger
+6007|Mother Aquarius
+6008|Royal Soldier
+6009|Levi Ackerman
+6010|Levi Ackerman (ENG)
+6011|Golden Rune Breaker
+6012|Fallen Angel
+6013|Eren Yager
+6014|Eren Yager (ENG)

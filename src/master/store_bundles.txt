@@ -1,0 +1,34 @@
+2609|Halloween Party Bundle|/ui/fe2/store/icons/bundle.tga|Halloween Party Bundle|1900|11000
+2692|Support Ward Bundle|/ui/fe2/elements/store2/bundle/bundle_default_d.png|Support Ward Bundle|1000|7500
+2908|Classic Ganker Ward Bundle|/ui/fe2/store/icons/bundle.tga|Classic Ganker Ward Bundle|600|6000
+4689|SUPER DOLL BOX|/ui/fe2/elements/store2/bundle/bundle_default_d.png|SUPER DOLL BOX|9999|99999
+5076|Bronze Season 6 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Bronze Season 6 Reward|999|9002
+5077|Bronze Season 7 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Bronze Season 7 Reward|999|9002
+5078|Bronze Season 8 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Bronze Season 8 Reward|999|9002
+5082|Silver Season 6 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Silver Season 6 Reward|999|9002
+5083|Silver Season 7 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Silver Season 7 Reward|999|9002
+5084|Silver Season 8 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Silver Season 8 Reward|999|9002
+5088|Gold Season 6 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Gold Season 6 Reward|999|9002
+5089|Gold Season 7 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Gold Season 7 Reward|999|9002
+5090|Gold Season 8 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Gold Season 8 Reward|999|9002
+5094|Diamond Season 6 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Diamond Season 6 Reward|999|9002
+5095|Diamond Season 7 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Diamond Season 7 Reward|999|9002
+5096|Diamond Season 8 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Diamond Season 8 Reward|999|9002
+5098|Legendary Season 4 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Legendary Season 4 Reward|999|9002
+5100|Legendary Season 6 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Legendary Season 6 Reward|999|9002
+5101|Legendary Season 7 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Legendary Season 7 Reward|999|9002
+5102|Legendary Season 8 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Legendary Season 8 Reward|999|9002
+5106|Immortal Season 6 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Immortal Season 6 Reward|999|9002
+5107|Immortal Season 7 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Immortal Season 7 Reward|999|9002
+5108|Immortal Season 8 Reward|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Immortal Season 8 Reward|999|9002
+5124|Beauty and the Beast Bundle|/ui/fe2/elements/store2/bundle/bundle_default_l.png|Beauty and the Beast Bundle|1000|9002
+5177|Goldenveil.AltBundle|/heroes/goldenveil/icon.tga|Goldenveil Elite|800|9002
+5178|Lurx.AltBundle|/heroes/goldenveil/alt/icon.tga|Lurx|450|9002
+5179|Copperhead.AltBundle|/heroes/goldenveil/alt2/icon.tga|Copperhead|390|9002
+5352|Chi.AltBundle|/heroes/chi/icon.tga|Chi Elite|800|9002
+5466|Evil Masters|/ui/fe2/elements/store2/bundle/bundle_default_d.png|Evil Masters|1125|9002
+5518|Mimix.AltBundle|/heroes/mimix/icon.tga|Mimix Elite|800|9002
+5519|Unity.AltBundle|/heroes/mimix/alt/icon.tga|Unity|450|9002
+5520|Severance.AltBundle|/heroes/mimix/alt2/icon.tga|Severance|390|9002
+5589|Aluna Red Riding Hood|/heroes/aluna/alt8/icon.tga|Hero Alt- Aluna Red Riding Hood|50|0
+5642|Academy gangster bundle|/ui/fe2/elements/store2/bundle/bundle_default_d.png|Academy gangster bundle|1200|9002

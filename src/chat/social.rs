@@ -363,22 +363,19 @@ fn user_status(world: &World, account_id: i32, target_name: &str) {
 }
 
 fn staff_join_match(world: &World, account_id: i32, target_name: &str) {
-    let Some(staff) = world.clients.get(&account_id).filter(|client| client.staff) else { return };
-    let target = world
-        .client_by_name(target_name)
-        .filter(|target| target.status == status::JOINING_GAME || target.status == status::IN_GAME)
-        .filter(|target| !target.server_address.is_empty());
-    let Some(target) = target else {
-        super::channels::system_message(world, account_id, "Staff", &format!("{target_name} is not in a match."));
+    let Some(requester) = world.clients.get(&account_id) else { return };
+    let Some(target) = world.clients.values().find(|client| {
+        client.name.eq_ignore_ascii_case(target_name) || client.display_name.eq_ignore_ascii_case(target_name)
+    }) else {
         return;
     };
-    let address = match server_for_address(world, &target.server_address) {
-        Some(server) => format!("{}:{}", crate::state::address_for_peer(&server.address, &staff.reached_via), server.port),
-        None => target.server_address.clone(),
-    };
-    info!("{} joins the match of {} at {address}", staff.name, target.name);
-    // ChatCommandDispatch `0x1806D1020`
-    staff.peer.send(PacketWriter::new(opcodes::STAFF_JOIN_MATCH_RESPONSE).str(&address).finish());
+    let match_id = target.last_played_match_id;
+    for server in world.servers.values().filter(|server| match_id > 0 && server.last_hosted_match_id == match_id) {
+        let address = format!("{}:{}", crate::state::address_for_peer(&server.address, &requester.reached_via), server.port);
+        info!("{} joins match {match_id} of {} at {address}", requester.name, target.name);
+        // ChatCommandDispatch `0x1806D1020`
+        requester.peer.send(PacketWriter::new(opcodes::STAFF_JOIN_MATCH_RESPONSE).str(&address).finish());
+    }
 }
 
 // HandleUserInfoNoExist `0x1806C28E0`
@@ -760,6 +757,7 @@ fn clan_accept(state: &AppState, world: &mut World, account_id: i32) -> anyhow::
             clan.channel_name()
         };
         refresh(state, world, &[account_id]);
+        world.broadcast_name_change(account_id, &[]);
         let name = world.clients.get(&account_id).map(|client| client.name.clone()).unwrap_or_default();
         info!("{name} joined clan {channel}");
         let frame = PacketWriter::new(opcodes::NEW_CLAN_MEMBER).i32(account_id).str(&name).finish();
@@ -822,6 +820,9 @@ fn clan_accept(state: &AppState, world: &mut World, account_id: i32) -> anyhow::
         world.join_channel(*id, &channel);
         world.broadcast_presence(*id);
     }
+    for id in &everyone {
+        world.broadcast_name_change(*id, &[]);
+    }
     Ok(())
 }
 
@@ -881,14 +882,9 @@ fn clan_remove_notify(state: &AppState, world: &mut World, account_id: i32, targ
     for member in &members {
         world.send_to(*member, frame.clone());
     }
-    world.leave_channel(target, &format!("Clan {}", clan.name));
     refresh(state, world, &[target]);
-    if let Some(client) = world.clients.get(&target) {
-        let rename = PacketWriter::new(opcodes::NAME_CHANGE).i32(target).str(&client.name).finish();
-        for friend in &client.friends {
-            world.send_to(*friend, rename.clone());
-        }
-    }
+    world.broadcast_name_change(target, &members);
+    world.leave_channel(target, &format!("Clan {}", clan.name));
     world.broadcast_presence(target);
     if clan.tier == ClanTier::Leader.code() || target == account_id {
         if let Some(leader) = new_leader.filter(|leader| world.clients.get(leader).is_some_and(|client| client.clan.as_ref().is_some_and(|clan| clan.tier != 3))) {
